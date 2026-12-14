@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: If you use this software, cite Hanlin Wu's accompanying paper. Cite the Falster
+  archive separately when reusing its data.
+type: software
+title: 'Data S1: Which time gates distinguish interface motion from conductivity changes
+  in transient electromagnetic monitoring?'
+authors:
+- family-names: Wu
+  given-names: Hanlin
+  affiliation: Jilin University
+  email: wuhl2325@mails.jlu.edu.cn
+abstract: Forward solvers, gate-selection rules and numerical results for testing a specified
+  interface rise against conductivity, gain and timing changes in transient electromagnetic
+  monitoring. Includes four layered models and three inter-gate covariance designs.
+keywords:
+- transient electromagnetics
+- experimental design
+- hypothesis testing
+- hydrogeophysics
+license: MIT

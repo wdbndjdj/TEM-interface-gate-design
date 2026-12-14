@@ -1,0 +1,4106 @@
+{
+  "n_cal": 300,
+  "n_test": 300,
+  "alpha": 0.05,
+  "model": {
+    "profile": "A",
+    "baseline_depths_m": [
+      4.0,
+      20.0,
+      60.0
+    ],
+    "rho_ohm_m": [
+      10.23,
+      176.45,
+      21.62,
+      6.91
+    ],
+    "epoch_log_sd": [
+      0.005,
+      0.005,
+      0.005,
+      0.005,
+      0.005,
+      0.005,
+      0.005,
+      0.005,
+      0.005,
+      0.005,
+      0.005,
+      0.00501,
+      0.00503,
+      0.00511,
+      0.00529,
+      0.00585,
+      0.00738,
+      0.0115,
+      0.0212,
+      0.0387
+    ],
+    "difference_whitener": [
+      141.42135623730948,
+      141.42135623730948,
+      141.42135623730948,
+      141.42135623730948,
+      141.42135623730948,
+      141.42135623730948,
+      141.42135623730948,
+      141.42135623730948,
+      141.42135623730948,
+      141.42135623730948,
+      141.42135623730948,
+      141.1390780811472,
+      140.5778889038862,
+      138.3770608975631,
+      133.66857867420555,
+      120.87295404898246,
+      95.8139269900471,
+      61.48754619013456,
+      33.354093452195634,
+      18.271493053915957
+    ],
+    "nuisance_box_abs": {
+      "each_conductivity_fraction": 0.1,
+      "gain_fraction": 0.005,
+      "timing_us": 0.1
+    },
+    "states": {
+      "S0_nominal": {
+        "rise_m": 0.0,
+        "conductivity_fraction": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gain_fraction": 0.0,
+        "timing_us": 0.0,
+        "whitened_difference_mean": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "S1_adverse_main": {
+        "rise_m": 0.0,
+        "conductivity_fraction": [
+          0.09999999999999999,
+          -0.09999999999999999,
+          0.09999999999999999,
+          -0.014782551304258464
+        ],
+        "gain_fraction": 0.005,
+        "timing_us": -0.05043050060089796,
+        "whitened_difference_mean": [
+          19.607448644175122,
+          22.300867987245084,
+          23.310826045146158,
+          23.4619926547302,
+          23.149265122444966,
+          22.59839768241542,
+          21.62410871232461,
+          19.844732502179475,
+          18.253514357173366,
+          17.743531998377996,
+          17.98490560209775,
+          18.193607805907337,
+          17.766799596364564,
+          16.344835775302975,
+          14.269910898324135,
+          11.367633438087378,
+          7.83582859638322,
+          4.296818573147724,
+          1.9938940643646788,
+          0.9476401850912772
+        ]
+      },
+      "S2_cond_opposite": {
+        "rise_m": 0.0,
+        "conductivity_fraction": [
+          -0.1,
+          -0.1,
+          0.1,
+          0.1
+        ],
+        "gain_fraction": 0.0,
+        "timing_us": 0.0,
+        "whitened_difference_mean": [
+          -23.564715966417367,
+          -26.608887320573057,
+          -27.67204724187033,
+          -27.566452382465027,
+          -26.74489466335114,
+          -25.498461050101152,
+          -23.27882330940627,
+          -18.723252950664644,
+          -12.915006965587901,
+          -7.878005030829309,
+          -3.65436225490402,
+          -0.6230344563467198,
+          1.5019977873255523,
+          2.918327174362582,
+          3.7556183210619425,
+          4.126062379160942,
+          3.8407359069673337,
+          2.880591608453558,
+          1.7940389546624043,
+          1.0990050759698402
+        ]
+      },
+      "S3_gain_timing": {
+        "rise_m": 0.0,
+        "conductivity_fraction": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gain_fraction": 0.005,
+        "timing_us": 0.1,
+        "whitened_difference_mean": [
+          -3.3452611262798015,
+          -2.8864054718829206,
+          -2.433143309114066,
+          -2.0370883018777572,
+          -1.7054199862691537,
+          -1.4287395107587577,
+          -1.1026376678544834,
+          -0.6635002318674644,
+          -0.2852645626486199,
+          -0.03438320510973075,
+          0.15337844443632295,
+          0.29096553715331896,
+          0.39762140517384686,
+          0.4728568054535551,
+          0.5095008429560689,
+          0.4948368071092992,
+          0.41155139908643745,
+          0.2738712347858889,
+          0.15243255552155444,
+          0.08498645829126494
+        ]
+      },
+      "S4_late_adverse": {
+        "rise_m": 0.0,
+        "conductivity_fraction": [
+          0.0940908609214463,
+          -0.09999999999999999,
+          0.09999999999999999,
+          -0.01430640542753808
+        ],
+        "gain_fraction": 0.005,
+        "timing_us": -0.09999999999999999,
+        "whitened_difference_mean": [
+          20.539161038159996,
+          22.85495238865629,
+          23.56810048155804,
+          23.499383917754145,
+          23.030010966426406,
+          22.36949975405663,
+          21.29435660396919,
+          19.43865999165001,
+          17.84998941324312,
+          17.37751241747728,
+          17.65716784827496,
+          17.898099440139585,
+          17.505918671008367,
+          16.12673234277645,
+          14.095764990087979,
+          11.24135246031676,
+          7.757096334457291,
+          4.258552862454436,
+          1.9784592827019336,
+          0.9413924966693021
+        ]
+      },
+      "R0_nominal": {
+        "rise_m": 2.0,
+        "conductivity_fraction": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gain_fraction": 0.0,
+        "timing_us": 0.0,
+        "whitened_difference_mean": [
+          -0.0004571235922703364,
+          -0.0008243208042109949,
+          -0.0016359894416415497,
+          -0.003758367434307368,
+          -0.008839063452418212,
+          -0.019210317643306055,
+          -0.049331506227301467,
+          -0.17676987795901833,
+          -0.5179060736584129,
+          -0.9639475881620803,
+          -1.2118256297284837,
+          -0.8681902172841739,
+          0.1491736339154844,
+          1.575483148567876,
+          2.7833715908741925,
+          3.408880706612423,
+          3.149520612271934,
+          2.1672313172248736,
+          1.1873192437167706,
+          0.6360647700492964
+        ]
+      },
+      "R1_adverse_main": {
+        "rise_m": 2.0,
+        "conductivity_fraction": [
+          0.0856460122649052,
+          0.09999999999999999,
+          0.07830196110029804,
+          -0.09999999999999999
+        ],
+        "gain_fraction": -0.005,
+        "timing_us": -0.09999999999999999,
+        "whitened_difference_mean": [
+          19.470739265679732,
+          22.160062573527828,
+          23.249422292086827,
+          23.51757261304122,
+          23.324614017658927,
+          22.876760330445148,
+          22.003029948215755,
+          20.222693523151207,
+          18.266977397316204,
+          17.145517340465734,
+          16.8839210221539,
+          17.13126594811626,
+          17.3194187790719,
+          16.772374547859314,
+          15.281960357771476,
+          12.437941658931516,
+          8.459197118105166,
+          4.329521389498242,
+          1.737413414110166,
+          0.6509762845174925
+        ]
+      },
+      "R2_adverse_opposite": {
+        "rise_m": 2.0,
+        "conductivity_fraction": [
+          0.1,
+          0.1,
+          -0.1,
+          -0.1
+        ],
+        "gain_fraction": -0.005,
+        "timing_us": 0.0,
+        "whitened_difference_mean": [
+          18.693789789261626,
+          22.26974136572406,
+          23.92689075597012,
+          24.456902750881085,
+          24.259557341318406,
+          23.588726510984568,
+          22.076740957084652,
+          18.357922850610837,
+          12.78101561294185,
+          7.361302074052099,
+          2.7177449460710825,
+          -0.2023280314708979,
+          -1.5744577418412722,
+          -1.8677621628008625,
+          -1.7766660830476642,
+          -1.7062859566548074,
+          -1.658504235395932,
+          -1.440245356691049,
+          -1.046724701720244,
+          -0.7224232937934173
+        ]
+      }
+    },
+    "late_pair_distance": 2.1431414198247225,
+    "late_distance_enclosure": [
+      2.143141318619,
+      2.143141521026
+    ],
+    "nuisance_projection_in_nominal_rise_units": {
+      "all_20": {
+        "S2_vs_S0": 1.7991646212140997,
+        "R2_vs_R0": -2.101122799977379
+      },
+      "late_7_20": {
+        "S2_vs_S0": 1.7774437298997805,
+        "R2_vs_R0": -2.081364437277983
+      }
+    },
+    "construction": [
+      "Epoch 1 nominal. S1/R1: full-20 paper witness for both masks.",
+      "S2: opposite shallow/deep conductivity changes. R2: reverse S2 and apply minimum gain. S3: maximum positive gain and delay.",
+      "S4: stationary endpoint of the frozen gates 7-20 hard pair, not a claim of maximal false alarms for every method."
+    ]
+  },
+  "gate_sets": {
+    "all_20": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "late_7_20": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ]
+  },
+  "method_order": [
+    "inv_indep",
+    "inv_lci_moderate",
+    "inv_lci_tight",
+    "linear",
+    "quadratic"
+  ],
+  "state_order": [
+    "S0_nominal",
+    "S1_adverse_main",
+    "S2_cond_opposite",
+    "S3_gain_timing",
+    "S4_late_adverse",
+    "R0_nominal",
+    "R1_adverse_main",
+    "R2_adverse_opposite"
+  ],
+  "protocol_order": [
+    "fixed",
+    "single_s1",
+    "minimax"
+  ],
+  "decision": "Strict score > threshold. Positive z1-z2 is a rise. No test refitting of cuts.",
+  "protocols": {
+    "fixed": "Wald 1.6449 or frozen finite-quadrature detector threshold.",
+    "single_s1": "Midpoint of ordered calibration S1 scores 285 and 286 (1-based).",
+    "minimax": "Maximum of the five separate null midpoints; no pooling."
+  },
+  "rng": {
+    "generator": "NumPy PCG64",
+    "seed": 2026121404,
+    "spawn_key": "[split index (calibration=0,test=1), zero-based state index]",
+    "independent": [
+      "split",
+      "state",
+      "trial",
+      "epoch",
+      "gate"
+    ],
+    "paired_across": [
+      "gate set",
+      "method",
+      "protocol"
+    ]
+  },
+  "solver": {
+    "source": "inversion_compare.exact_fit; polynomial initialization only, full Square analytic Jacobians and exact stationarity check.",
+    "coupling_sd_scaled": {
+      "inv_lci_moderate": 0.5,
+      "inv_lci_tight": 0.1
+    },
+    "tolerance": 2e-06,
+    "numerical_processes": 9,
+    "wald": "(z1-z2)/sqrt(V1+V2-2*Cov12); inverse penalized GN, known log SD. Independent Cov12=0. No depth or timing tie in LCI.",
+    "detector": "inversion_compare.load_rules and detectors, unchanged scores.",
+    "jacobian": {
+      "stencil": "5-point central vs Square.predict",
+      "scaled_step": 0.003,
+      "relative_column_errors": {
+        "S0_nominal": {
+          "max_forward_error_sd": 8.090146909877605e-12,
+          "all_20": [
+            8.213263627173785e-11,
+            7.098302028347991e-10,
+            9.707087063518547e-11,
+            6.05361159486894e-10,
+            7.800995259397204e-10,
+            2.1019357945994172e-16,
+            1.3976172998992046e-11
+          ],
+          "late_7_20": [
+            1.4424090889330245e-10,
+            8.994548825657189e-10,
+            9.703639647415126e-11,
+            6.051063556303367e-10,
+            7.800305559586891e-10,
+            2.0296121257600589e-16,
+            3.8128632193428464e-11
+          ]
+        },
+        "S1_adverse_main": {
+          "max_forward_error_sd": 1.3486101124726702e-11,
+          "all_20": [
+            8.254199562697242e-11,
+            8.970254395254384e-10,
+            1.5475527711697476e-10,
+            8.184140356241577e-10,
+            6.504198914664177e-10,
+            3.113378209554494e-13,
+            8.439209610052338e-12
+          ],
+          "late_7_20": [
+            1.3875909627148095e-10,
+            1.105846844514755e-09,
+            1.5479918226738808e-10,
+            8.181303880577915e-10,
+            6.503565100157353e-10,
+            3.4982522224963956e-13,
+            2.227657545749928e-11
+          ]
+        },
+        "S2_cond_opposite": {
+          "max_forward_error_sd": 1.014566208823453e-11,
+          "all_20": [
+            7.241609566536835e-11,
+            7.984702547790125e-10,
+            7.068906481150138e-11,
+            1.1443729381358922e-09,
+            3.696848097968687e-10,
+            4.463934556602402e-13,
+            1.1902486292457088e-11
+          ],
+          "late_7_20": [
+            1.3959544878937732e-10,
+            1.0793052243793428e-09,
+            7.046346565017466e-11,
+            1.1439471409493426e-09,
+            3.6949590854394126e-10,
+            2.7746045489703203e-13,
+            3.346560322822279e-11
+          ]
+        },
+        "S3_gain_timing": {
+          "max_forward_error_sd": 8.316625166315816e-12,
+          "all_20": [
+            8.201241299935112e-11,
+            7.076247692226217e-10,
+            9.610100709432665e-11,
+            6.058710122289936e-10,
+            7.813830221212821e-10,
+            8.771235235252945e-14,
+            1.01569489015993e-11
+          ],
+          "late_7_20": [
+            1.4438437266563373e-10,
+            8.986288316536394e-10,
+            9.606910795595608e-11,
+            6.056010038306653e-10,
+            7.813116686530001e-10,
+            3.369732879681495e-14,
+            1.5505663539855618e-11
+          ]
+        },
+        "S4_late_adverse": {
+          "max_forward_error_sd": 1.1081802142598463e-11,
+          "all_20": [
+            6.832524844553854e-11,
+            8.511913273536374e-10,
+            1.2461562799876552e-10,
+            8.178540070994763e-10,
+            4.1198235524100993e-10,
+            4.3316644482244777e-13,
+            1.0900381251574557e-11
+          ],
+          "late_7_20": [
+            1.151301770707975e-10,
+            1.0503373047504026e-09,
+            1.2457669087121075e-10,
+            8.177269129811477e-10,
+            4.119417472063544e-10,
+            2.4426528523436476e-13,
+            2.774926806015648e-11
+          ]
+        },
+        "R0_nominal": {
+          "max_forward_error_sd": 4.5421444383464404e-12,
+          "all_20": [
+            7.966699527356074e-11,
+            9.714261098909303e-10,
+            2.34963014618358e-10,
+            8.406127047466188e-10,
+            2.8127197463781784e-10,
+            5.141220752643198e-14,
+            1.4194129140294589e-11
+          ],
+          "late_7_20": [
+            1.3985468905859207e-10,
+            1.2325625382151426e-09,
+            2.3504638329252065e-10,
+            8.400522957891493e-10,
+            2.8001344172489447e-10,
+            6.469209297230558e-14,
+            3.8532850276538084e-11
+          ]
+        },
+        "R1_adverse_main": {
+          "max_forward_error_sd": 8.666845019433822e-12,
+          "all_20": [
+            8.443233573947209e-11,
+            6.489442078729944e-10,
+            1.485313949774093e-10,
+            6.894872277567705e-10,
+            6.877757545351733e-10,
+            4.2282344909569073e-13,
+            1.1072737221854699e-11
+          ],
+          "late_7_20": [
+            1.4164423721234194e-10,
+            7.98560445504421e-10,
+            1.485246682720998e-10,
+            6.894534289449803e-10,
+            6.876476121775782e-10,
+            3.514764883896937e-13,
+            2.7753002386686408e-11
+          ]
+        },
+        "R2_adverse_opposite": {
+          "max_forward_error_sd": 1.4976908602193362e-11,
+          "all_20": [
+            1.0759225139620198e-10,
+            6.056834707555352e-10,
+            1.4217135618880004e-10,
+            6.491472802628785e-10,
+            3.162482750539445e-10,
+            3.873445090520179e-13,
+            1.1987326405162655e-11
+          ],
+          "late_7_20": [
+            1.7380207364204432e-10,
+            7.299692856228468e-10,
+            1.4206628026895786e-10,
+            6.489610879109688e-10,
+            3.1615500393942014e-10,
+            2.5817810648853436e-13,
+            3.227514932707266e-11
+          ]
+        }
+      }
+    }
+  },
+  "interpretation": [
+    "Only test counts estimate performance. Rising calibration scores are audit-only.",
+    "Max and min range over five stationary and three rising states, not the full box. The 5% calibration cap is empirical; it is not a guarantee on held-out size.",
+    "cp95: marginal exact binomial intervals conditional on the frozen threshold. simultaneous95: extrema of Bonferroni Clopper-Pearson bounds over 8 states within each gate/method/protocol, not across comparisons or calibration draws.",
+    "Historical in-sample midpoint calculation is separate and never used for fitting."
+  ],
+  "historical_in_sample": {
+    "all_20": {
+      "inv_indep": {
+        "n": 200,
+        "threshold": 1.8060875516374995,
+        "S1_count": 10,
+        "R1_count": 177
+      },
+      "inv_lci_moderate": {
+        "n": 200,
+        "threshold": 2.1580621786105127,
+        "S1_count": 10,
+        "R1_count": 164
+      },
+      "inv_lci_tight": {
+        "n": 200,
+        "threshold": 3.1982671266847302,
+        "S1_count": 10,
+        "R1_count": 157
+      },
+      "linear": {
+        "n": 200,
+        "threshold": 2.3955843144841262,
+        "S1_count": 10,
+        "R1_count": 163
+      },
+      "quadratic": {
+        "n": 200,
+        "threshold": 1.569118416343943,
+        "S1_count": 10,
+        "R1_count": 167
+      }
+    },
+    "late_7_20": {
+      "inv_indep": {
+        "n": 200,
+        "threshold": 1.8674684499206107,
+        "S1_count": 10,
+        "R1_count": 174
+      },
+      "inv_lci_moderate": {
+        "n": 200,
+        "threshold": 2.1520721846170616,
+        "S1_count": 10,
+        "R1_count": 162
+      },
+      "inv_lci_tight": {
+        "n": 200,
+        "threshold": 3.417166957681872,
+        "S1_count": 10,
+        "R1_count": 145
+      },
+      "linear": {
+        "n": 200,
+        "threshold": 2.177999399987762,
+        "S1_count": 10,
+        "R1_count": 152
+      },
+      "quadratic": {
+        "n": 200,
+        "threshold": 1.5409546015592146,
+        "S1_count": 10,
+        "R1_count": 161
+      }
+    }
+  },
+  "calibration_state_thresholds": {
+    "all_20": {
+      "inv_indep": {
+        "S0_nominal": 1.352377624222321,
+        "S1_adverse_main": 1.7281170300216757,
+        "S2_cond_opposite": 2.0219556571608113,
+        "S3_gain_timing": 1.6303788742453333,
+        "S4_late_adverse": 1.852502046652127
+      },
+      "inv_lci_moderate": {
+        "S0_nominal": 1.5124761336198231,
+        "S1_adverse_main": 2.1369495516180486,
+        "S2_cond_opposite": 2.822029946891396,
+        "S3_gain_timing": 1.6321099274508217,
+        "S4_late_adverse": 2.0613918630532617
+      },
+      "inv_lci_tight": {
+        "S0_nominal": 1.5324311329045246,
+        "S1_adverse_main": 3.316241512058705,
+        "S2_cond_opposite": 5.578582555632945,
+        "S3_gain_timing": 1.8637268847813626,
+        "S4_late_adverse": 3.212948261158415
+      },
+      "linear": {
+        "S0_nominal": 1.7424420704922847,
+        "S1_adverse_main": 2.4686204118651656,
+        "S2_cond_opposite": 1.9202182117306794,
+        "S3_gain_timing": 1.874837273028653,
+        "S4_late_adverse": 2.5039440690524946
+      },
+      "quadratic": {
+        "S0_nominal": 0.6919543200207815,
+        "S1_adverse_main": 1.4806805039257682,
+        "S2_cond_opposite": 1.474727580652901,
+        "S3_gain_timing": 0.959625747993043,
+        "S4_late_adverse": 1.609274540931021
+      }
+    },
+    "late_7_20": {
+      "inv_indep": {
+        "S0_nominal": 1.3435452962298906,
+        "S1_adverse_main": 1.7420040693056826,
+        "S2_cond_opposite": 1.9704335461016673,
+        "S3_gain_timing": 1.3693622697543921,
+        "S4_late_adverse": 2.0391144949776914
+      },
+      "inv_lci_moderate": {
+        "S0_nominal": 1.4431606788524123,
+        "S1_adverse_main": 1.99463499866126,
+        "S2_cond_opposite": 2.9376431314016775,
+        "S3_gain_timing": 1.5363992181125963,
+        "S4_late_adverse": 2.204079919128026
+      },
+      "inv_lci_tight": {
+        "S0_nominal": 1.5504966044603576,
+        "S1_adverse_main": 3.252620191999683,
+        "S2_cond_opposite": 5.92504352753625,
+        "S3_gain_timing": 1.8542965129743374,
+        "S4_late_adverse": 3.2745069577321173
+      },
+      "linear": {
+        "S0_nominal": 1.4621685981420018,
+        "S1_adverse_main": 2.2339235135863893,
+        "S2_cond_opposite": 1.6455905823097006,
+        "S3_gain_timing": 1.7442984282714717,
+        "S4_late_adverse": 2.2438913720504567
+      },
+      "quadratic": {
+        "S0_nominal": 0.7967669642453175,
+        "S1_adverse_main": 1.4045829269966856,
+        "S2_cond_opposite": 1.4491301701366672,
+        "S3_gain_timing": 1.110584476914731,
+        "S4_late_adverse": 1.695548326622526
+      }
+    }
+  },
+  "frozen_threshold_sha256": {
+    "all_20": "738a27d7bfec656a200229454614d520edd7f27cd7728a044fefc2c2e0c010a6",
+    "late_7_20": "72c62cc2c8c3f6330465fbcbc04fb52e8cfa05332247925805dfe83484a222aa"
+  },
+  "calibration": {
+    "standard_noise_sha256": {
+      "S0_nominal": "4864382dab58522e826152f950d6295ef74bd03c6f7ff4f65006c85d2a2edaad",
+      "S1_adverse_main": "6c6de48416a227309ef99bd7cecef561e8435203b4f8092ddc29c75f1649b654",
+      "S2_cond_opposite": "811a222e1f716b5976853b9d9de453c37040246cb380fe3a5cdeda56f2106c75",
+      "S3_gain_timing": "773f97840a12196abd8e3725ad075f54d74e71b9a013c283ea8d8759a09556cb",
+      "S4_late_adverse": "2b931348a50cb63a557ca656a51cff09cd4191be0097be32188f8eb30fcc5f31",
+      "R0_nominal": "21c0fa357d0de41be66b1642100d942a3e90aa2baa48d5b59300af27fc3e31c4",
+      "R1_adverse_main": "9a22e9feb1d0caf1214522355a573e9158ea5442e83dfdc2852a3bd6df5f3ebd",
+      "R2_adverse_opposite": "494a11c9dfee5759e19d961513d3718364e0bfd7ec2d4daae8f562e23464e029"
+    },
+    "checks": {
+      "all_20": {
+        "solver": {
+          "inv_indep": {
+            "fits": 4800,
+            "max_gn_norm": 1.9999245056909573e-06,
+            "max_exact_evaluations": 2,
+            "min_se_m": 0.4679308077741928,
+            "max_se_m": 0.6825988606511065
+          },
+          "inv_lci_moderate": {
+            "fits": 2400,
+            "max_gn_norm": 1.9631562126542822e-06,
+            "max_exact_evaluations": 2,
+            "min_se_m": 0.3785691848792338,
+            "max_se_m": 0.533957235911856
+          },
+          "inv_lci_tight": {
+            "fits": 2400,
+            "max_gn_norm": 1.9470153124665887e-06,
+            "max_exact_evaluations": 2,
+            "min_se_m": 0.3331385588598806,
+            "max_se_m": 0.42646556502841976
+          }
+        },
+        "fixed_cut_gaussian_probability_check": {
+          "linear": {
+            "S0_nominal": 0.0025250611912972327,
+            "S1_adverse_main": 0.029787809409379782,
+            "S2_cond_opposite": 0.0028180189796715434,
+            "S3_gain_timing": 0.003986709063337778,
+            "S4_late_adverse": 0.028093790488013276,
+            "R0_nominal": 0.7612896499278657,
+            "R1_adverse_main": 0.6659433579016772,
+            "R2_adverse_opposite": 0.5413071209224887
+          },
+          "quadratic": {
+            "S0_nominal": 0.0062244343799091545,
+            "S1_adverse_main": 0.04997315316765144,
+            "S2_cond_opposite": 0.023231829440010385,
+            "S3_gain_timing": 0.010181350891067396,
+            "S4_late_adverse": 0.04894097362103406,
+            "R0_nominal": 0.986885667875749,
+            "R1_adverse_main": 0.8028477927345465,
+            "R2_adverse_opposite": 0.8073297598998097
+          }
+        }
+      },
+      "late_7_20": {
+        "solver": {
+          "inv_indep": {
+            "fits": 4800,
+            "max_gn_norm": 1.9833337529610967e-06,
+            "max_exact_evaluations": 2,
+            "min_se_m": 0.4900293318317676,
+            "max_se_m": 0.7187724809849164
+          },
+          "inv_lci_moderate": {
+            "fits": 2400,
+            "max_gn_norm": 1.967951849322572e-06,
+            "max_exact_evaluations": 2,
+            "min_se_m": 0.39477549154117686,
+            "max_se_m": 0.5632816237460379
+          },
+          "inv_lci_tight": {
+            "fits": 2400,
+            "max_gn_norm": 1.954876590466688e-06,
+            "max_exact_evaluations": 2,
+            "min_se_m": 0.33870942343995913,
+            "max_se_m": 0.4324619837428183
+          }
+        },
+        "fixed_cut_gaussian_probability_check": {
+          "linear": {
+            "S0_nominal": 0.004277979473680032,
+            "S1_adverse_main": 0.02788238391571169,
+            "S2_cond_opposite": 0.003956043532403381,
+            "S3_gain_timing": 0.005900601932343768,
+            "S4_late_adverse": 0.027229627442251575,
+            "R0_nominal": 0.6509775881764122,
+            "R1_adverse_main": 0.5636554323039181,
+            "R2_adverse_opposite": 0.4740729982470957
+          },
+          "quadratic": {
+            "S0_nominal": 0.009087789061050122,
+            "S1_adverse_main": 0.04602923099674308,
+            "S2_cond_opposite": 0.024611308250258028,
+            "S3_gain_timing": 0.01176018625698413,
+            "S4_late_adverse": 0.04998914282304151,
+            "R0_nominal": 0.9634241188141479,
+            "R1_adverse_main": 0.750859853847547,
+            "R2_adverse_opposite": 0.7361512228321503
+          }
+        }
+      }
+    }
+  },
+  "test": {
+    "standard_noise_sha256": {
+      "S0_nominal": "1d584eed34d25e9e84d56388645a0623d41d074e83255f2a22131ff00865903e",
+      "S1_adverse_main": "863247a7094aefbb401b5bf41cf67d847a80e83345fa3e82cf0017efcf06ab9d",
+      "S2_cond_opposite": "d77cf1ddeab7c6e53e1056f818517c51ac7afb9551bdb735c18faec80bc39c63",
+      "S3_gain_timing": "a91091fa543ebdfba1bc0f10c1407b5cddc5c5e6f518714ac2c5b19db87a7a56",
+      "S4_late_adverse": "05399f2db36ed475ced7fe94c21e2a28ee87ae9043b789384651cb8d181a574c",
+      "R0_nominal": "79b61362fff6ac3e2b9d09660678efc0fde1f26bb5e0027756cc90637f611e7b",
+      "R1_adverse_main": "21aa98facd5a70ab8420525360f9f3436a4b74a0c3729a441449fc3d2a3556d4",
+      "R2_adverse_opposite": "eab321f2d4afdd94dd259003fe78327119ad24200423093a6edaa8d24158b20e"
+    },
+    "checks": {
+      "all_20": {
+        "solver": {
+          "inv_indep": {
+            "fits": 4800,
+            "max_gn_norm": 1.999010678209204e-06,
+            "max_exact_evaluations": 2,
+            "min_se_m": 0.4697275180252462,
+            "max_se_m": 0.6645393640970447
+          },
+          "inv_lci_moderate": {
+            "fits": 2400,
+            "max_gn_norm": 1.978846333780962e-06,
+            "max_exact_evaluations": 2,
+            "min_se_m": 0.38432199138805473,
+            "max_se_m": 0.5173905911446511
+          },
+          "inv_lci_tight": {
+            "fits": 2400,
+            "max_gn_norm": 1.999496267114162e-06,
+            "max_exact_evaluations": 2,
+            "min_se_m": 0.3341308693053153,
+            "max_se_m": 0.4209675123218635
+          }
+        },
+        "fixed_cut_gaussian_probability_check": {
+          "linear": {
+            "S0_nominal": 0.0025250611912972327,
+            "S1_adverse_main": 0.029787809409379782,
+            "S2_cond_opposite": 0.0028180189796715434,
+            "S3_gain_timing": 0.003986709063337778,
+            "S4_late_adverse": 0.028093790488013276,
+            "R0_nominal": 0.7612896499278657,
+            "R1_adverse_main": 0.6659433579016772,
+            "R2_adverse_opposite": 0.5413071209224887
+          },
+          "quadratic": {
+            "S0_nominal": 0.0062244343799091545,
+            "S1_adverse_main": 0.04997315316765144,
+            "S2_cond_opposite": 0.023231829440010385,
+            "S3_gain_timing": 0.010181350891067396,
+            "S4_late_adverse": 0.04894097362103406,
+            "R0_nominal": 0.986885667875749,
+            "R1_adverse_main": 0.8028477927345465,
+            "R2_adverse_opposite": 0.8073297598998097
+          }
+        }
+      },
+      "late_7_20": {
+        "solver": {
+          "inv_indep": {
+            "fits": 4800,
+            "max_gn_norm": 1.9982806873352856e-06,
+            "max_exact_evaluations": 2,
+            "min_se_m": 0.489070977590908,
+            "max_se_m": 0.7072488549401462
+          },
+          "inv_lci_moderate": {
+            "fits": 2400,
+            "max_gn_norm": 1.9504140772182877e-06,
+            "max_exact_evaluations": 2,
+            "min_se_m": 0.3984119375566518,
+            "max_se_m": 0.5510189937867557
+          },
+          "inv_lci_tight": {
+            "fits": 2400,
+            "max_gn_norm": 1.991386782816814e-06,
+            "max_exact_evaluations": 2,
+            "min_se_m": 0.34037803582566745,
+            "max_se_m": 0.4276154988274873
+          }
+        },
+        "fixed_cut_gaussian_probability_check": {
+          "linear": {
+            "S0_nominal": 0.004277979473680032,
+            "S1_adverse_main": 0.02788238391571169,
+            "S2_cond_opposite": 0.003956043532403381,
+            "S3_gain_timing": 0.005900601932343768,
+            "S4_late_adverse": 0.027229627442251575,
+            "R0_nominal": 0.6509775881764122,
+            "R1_adverse_main": 0.5636554323039181,
+            "R2_adverse_opposite": 0.4740729982470957
+          },
+          "quadratic": {
+            "S0_nominal": 0.009087789061050122,
+            "S1_adverse_main": 0.04602923099674308,
+            "S2_cond_opposite": 0.024611308250258028,
+            "S3_gain_timing": 0.01176018625698413,
+            "S4_late_adverse": 0.04998914282304151,
+            "R0_nominal": 0.9634241188141479,
+            "R1_adverse_main": 0.750859853847547,
+            "R2_adverse_opposite": 0.7361512228321503
+          }
+        }
+      }
+    }
+  },
+  "input_sha256": {
+    "sweep/wave4_calibrated_benchmark.py": "b533da2e0341828333ffabb817deca1b6415486ede35a186c8a20a1fc6c5eed1",
+    "sweep/inversion_compare.py": "a3c4256afc0d32cd4f436175bbeeebd7779ccd482b22c25978a8e613a2c50ad8",
+    "sweep/models.py": "f7a58b77bd5cdeca670f822a2c072888f4da04ba179d59cf87e8dc9f54a95e9f",
+    "code/decision.py": "b4dce4b3a310e02935bb9055b65c9fa6cc7da7fe44037716c6670032992b5842",
+    "code/forward.py": "4add5164fd8beb6a54d01bf8bf286c2013015c5bdaf20dea31756de9a71a0db5",
+    "finite/green.py": "68dc30e30214178f7e724b4ed466194044987901740753ff9efb1a8c38b7db27",
+    "data/Gate_times.txt": "c7b6648f394a03d22ae4aeea7013ea42b30dcce3b3d596ad186d7826083e72ae",
+    "data/Waveform.txt": "b08df1e9cd81dc1eb94d946a5ba82960acb6ccbe59216257c1631293087164e7",
+    "data/output_uncertainty.csv": "2a04964d3392daa8c6eedc8a73666f16fa3fca36eec82a5b9bccda90911fc375",
+    "quadratic/model.npz": "3743dcff4801b3035e8575142f3296a3d3042b064863f57dcbf2c17ed56a1b14",
+    "quadratic/witness.json": "a558c5c03bd78256b4fbc99ff8176b68c4b0e509c7f3a756fdd51bfa5db1e5a0",
+    "quadratic/statistic.py": "5b6b2db8cd3235b8dfe725e20321d5551216e4f14a9ca886384a9814dfa4f0d6",
+    "quadratic/linear_inputs/contrasts.csv": "006bcff0f63ebe821aaf9341e5a8e15374c80da151f67ef90e7e178a7e80b092",
+    "results/main.csv": "489ec1c31760443de35f0b3d1c189eaa1bb682bb845bb00639103990a150ef45",
+    "results/implications.json": "d1f21980ce8d58365c78bb647510211f6cf5daa1fa37730e132bd007e4b1d100",
+    "sweep/inputs/A-ind-late.json": "29b33ac9ba8f6e85ee3d13efc6bd6327a1504b0e8c5842636c45805045ced9ef",
+    "results/sweep/A-ind-late.json": "49c45b6dff8bb5156ffc1dea8a9f99e6b8dfad3ae844c11872548888e96e5224",
+    "results/sweep/inversion_benchmark.csv": "85bba8255b4efe92557d975e4b8b2f3d5df578382dae1ebc0d34c0f9f30a4892"
+  },
+  "versions": {
+    "python": "3.13.12",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  },
+  "results": {
+    "all_20": {
+      "inv_indep": {
+        "fixed": {
+          "threshold": 1.6449,
+          "calibration_counts": {
+            "S0_nominal": 10,
+            "S1_adverse_main": 18,
+            "S2_cond_opposite": 31,
+            "S3_gain_timing": 15,
+            "S4_late_adverse": 20,
+            "R0_nominal": 297,
+            "R1_adverse_main": 265,
+            "R2_adverse_opposite": 274
+          },
+          "max_cal_false_alarm": 0.10333333333333333,
+          "test": {
+            "S0_nominal": {
+              "count": 9,
+              "rate": 0.03,
+              "cp95": [
+                0.013807819555525977,
+                0.05618354824161587
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 16,
+              "rate": 0.05333333333333334,
+              "cp95": [
+                0.030788319773478054,
+                0.08516676490951425
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 25,
+              "rate": 0.08333333333333333,
+              "cp95": [
+                0.05465427587840893,
+                0.12055873687593494
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 16,
+              "rate": 0.05333333333333334,
+              "cp95": [
+                0.030788319773478054,
+                0.08516676490951425
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 19,
+              "rate": 0.06333333333333334,
+              "cp95": [
+                0.03855801982837607,
+                0.0971381966071202
+              ]
+            },
+            "R0_nominal": {
+              "count": 298,
+              "rate": 0.9933333333333333,
+              "cp95": [
+                0.9761265024278263,
+                0.9991916135872002
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 272,
+              "rate": 0.9066666666666666,
+              "cp95": [
+                0.8679351741503515,
+                0.9370823407312793
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 289,
+              "rate": 0.9633333333333334,
+              "cp95": [
+                0.9353414818037018,
+                0.9815565391875403
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S2_cond_opposite"
+            ],
+            "count": 25,
+            "rate": 0.08333333333333333,
+            "simultaneous95": [
+              0.045710330062642385,
+              0.13632791603338995
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R1_adverse_main"
+            ],
+            "count": 272,
+            "rate": 0.9066666666666666,
+            "simultaneous95": [
+              0.8516298128008124,
+              0.9467321534965255
+            ]
+          }
+        },
+        "single_s1": {
+          "threshold": 1.7281170300216757,
+          "calibration_counts": {
+            "S0_nominal": 8,
+            "S1_adverse_main": 15,
+            "S2_cond_opposite": 27,
+            "S3_gain_timing": 12,
+            "S4_late_adverse": 19,
+            "R0_nominal": 297,
+            "R1_adverse_main": 261,
+            "R2_adverse_opposite": 270
+          },
+          "max_cal_false_alarm": 0.09,
+          "test": {
+            "S0_nominal": {
+              "count": 8,
+              "rate": 0.02666666666666667,
+              "cp95": [
+                0.01158156775433392,
+                0.05186581196093093
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 14,
+              "rate": 0.04666666666666667,
+              "cp95": [
+                0.025744649467230946,
+                0.07705983810635875
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 21,
+              "rate": 0.07,
+              "cp95": [
+                0.0438503447554294,
+                0.1050139995500499
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 14,
+              "rate": 0.04666666666666667,
+              "cp95": [
+                0.025744649467230946,
+                0.07705983810635875
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 16,
+              "rate": 0.05333333333333334,
+              "cp95": [
+                0.030788319773478054,
+                0.08516676490951425
+              ]
+            },
+            "R0_nominal": {
+              "count": 298,
+              "rate": 0.9933333333333333,
+              "cp95": [
+                0.9761265024278263,
+                0.9991916135872002
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 265,
+              "rate": 0.8833333333333333,
+              "cp95": [
+                0.8414936728167544,
+                0.91737743306946
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 284,
+              "rate": 0.9466666666666667,
+              "cp95": [
+                0.9148332350904858,
+                0.9692116802265219
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S2_cond_opposite"
+            ],
+            "count": 21,
+            "rate": 0.07,
+            "simultaneous95": [
+              0.035926336922711244,
+              0.119991369090778
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R1_adverse_main"
+            ],
+            "count": 265,
+            "rate": 0.8833333333333333,
+            "simultaneous95": [
+              0.8240914897163951,
+              0.9285164865664274
+            ]
+          }
+        },
+        "minimax": {
+          "threshold": 2.0219556571608113,
+          "calibration_counts": {
+            "S0_nominal": 3,
+            "S1_adverse_main": 5,
+            "S2_cond_opposite": 15,
+            "S3_gain_timing": 6,
+            "S4_late_adverse": 10,
+            "R0_nominal": 294,
+            "R1_adverse_main": 234,
+            "R2_adverse_opposite": 254
+          },
+          "max_cal_false_alarm": 0.05,
+          "test": {
+            "S0_nominal": {
+              "count": 4,
+              "rate": 0.013333333333333334,
+              "cp95": [
+                0.0036445140520665214,
+                0.03378489626191786
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 4,
+              "rate": 0.013333333333333334,
+              "cp95": [
+                0.0036445140520665214,
+                0.03378489626191786
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 10,
+              "rate": 0.03333333333333333,
+              "cp95": [
+                0.016098167562619323,
+                0.06044532220126553
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 6,
+              "rate": 0.02,
+              "cp95": [
+                0.00737416200172641,
+                0.043021082673516856
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 8,
+              "rate": 0.02666666666666667,
+              "cp95": [
+                0.01158156775433392,
+                0.05186581196093093
+              ]
+            },
+            "R0_nominal": {
+              "count": 293,
+              "rate": 0.9766666666666667,
+              "cp95": [
+                0.9525174349702181,
+                0.9905684979382053
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 250,
+              "rate": 0.8333333333333334,
+              "cp95": [
+                0.7862443212000801,
+                0.8736943081113326
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 265,
+              "rate": 0.8833333333333333,
+              "cp95": [
+                0.8414936728167544,
+                0.91737743306946
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S2_cond_opposite"
+            ],
+            "count": 10,
+            "rate": 0.03333333333333333,
+            "simultaneous95": [
+              0.011676044731791749,
+              0.07256390832650508
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R1_adverse_main"
+            ],
+            "count": 250,
+            "rate": 0.8333333333333334,
+            "simultaneous95": [
+              0.7670306017805955,
+              0.8874751984833571
+            ]
+          }
+        }
+      },
+      "inv_lci_moderate": {
+        "fixed": {
+          "threshold": 1.6449,
+          "calibration_counts": {
+            "S0_nominal": 12,
+            "S1_adverse_main": 35,
+            "S2_cond_opposite": 100,
+            "S3_gain_timing": 14,
+            "S4_late_adverse": 40,
+            "R0_nominal": 300,
+            "R1_adverse_main": 276,
+            "R2_adverse_opposite": 270
+          },
+          "max_cal_false_alarm": 0.3333333333333333,
+          "test": {
+            "S0_nominal": {
+              "count": 14,
+              "rate": 0.04666666666666667,
+              "cp95": [
+                0.025744649467230946,
+                0.07705983810635875
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 33,
+              "rate": 0.11,
+              "cp95": [
+                0.07693896352761473,
+                0.15100322157472484
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 86,
+              "rate": 0.2866666666666667,
+              "cp95": [
+                0.23616169205207546,
+                0.3414416962920916
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 19,
+              "rate": 0.06333333333333334,
+              "cp95": [
+                0.03855801982837607,
+                0.0971381966071202
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 43,
+              "rate": 0.14333333333333334,
+              "cp95": [
+                0.1057122807214937,
+                0.18817488771914753
+              ]
+            },
+            "R0_nominal": {
+              "count": 300,
+              "rate": 1.0,
+              "cp95": [
+                0.9877790253057065,
+                1.0
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 280,
+              "rate": 0.9333333333333333,
+              "cp95": [
+                0.8989143547885917,
+                0.9588059837861013
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 279,
+              "rate": 0.93,
+              "cp95": [
+                0.8949860004499501,
+                0.9561496552445706
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S2_cond_opposite"
+            ],
+            "count": 86,
+            "rate": 0.2866666666666667,
+            "simultaneous95": [
+              0.21795473352067,
+              0.36311541252003293
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 279,
+            "rate": 0.93,
+            "simultaneous95": [
+              0.8800086309092219,
+              0.9640736630772887
+            ]
+          }
+        },
+        "single_s1": {
+          "threshold": 2.1369495516180486,
+          "calibration_counts": {
+            "S0_nominal": 4,
+            "S1_adverse_main": 15,
+            "S2_cond_opposite": 55,
+            "S3_gain_timing": 5,
+            "S4_late_adverse": 14,
+            "R0_nominal": 300,
+            "R1_adverse_main": 250,
+            "R2_adverse_opposite": 230
+          },
+          "max_cal_false_alarm": 0.18333333333333332,
+          "test": {
+            "S0_nominal": {
+              "count": 2,
+              "rate": 0.006666666666666667,
+              "cp95": [
+                0.0008083864127997911,
+                0.02387349757217368
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 11,
+              "rate": 0.03666666666666667,
+              "cp95": [
+                0.01844346081245977,
+                0.06465851819629824
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 43,
+              "rate": 0.14333333333333334,
+              "cp95": [
+                0.1057122807214937,
+                0.18817488771914753
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 8,
+              "rate": 0.02666666666666667,
+              "cp95": [
+                0.01158156775433392,
+                0.05186581196093093
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 16,
+              "rate": 0.05333333333333334,
+              "cp95": [
+                0.030788319773478054,
+                0.08516676490951425
+              ]
+            },
+            "R0_nominal": {
+              "count": 300,
+              "rate": 1.0,
+              "cp95": [
+                0.9877790253057065,
+                1.0
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 255,
+              "rate": 0.85,
+              "cp95": [
+                0.804483559315973,
+                0.8884374775698745
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 243,
+              "rate": 0.81,
+              "cp95": [
+                0.760955171642875,
+                0.8528025237104743
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S2_cond_opposite"
+            ],
+            "count": 43,
+            "rate": 0.14333333333333334,
+            "simultaneous95": [
+              0.09308544579294403,
+              0.20662065839637397
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 243,
+            "rate": 0.81,
+            "simultaneous95": [
+              0.7410854665705704,
+              0.8676237977979747
+            ]
+          }
+        },
+        "minimax": {
+          "threshold": 2.822029946891396,
+          "calibration_counts": {
+            "S0_nominal": 0,
+            "S1_adverse_main": 2,
+            "S2_cond_opposite": 15,
+            "S3_gain_timing": 0,
+            "S4_late_adverse": 4,
+            "R0_nominal": 298,
+            "R1_adverse_main": 183,
+            "R2_adverse_opposite": 151
+          },
+          "max_cal_false_alarm": 0.05,
+          "test": {
+            "S0_nominal": {
+              "count": 0,
+              "rate": 0.0,
+              "cp95": [
+                0.0,
+                0.012220974694293552
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 2,
+              "rate": 0.006666666666666667,
+              "cp95": [
+                0.0008083864127997911,
+                0.02387349757217368
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 13,
+              "rate": 0.043333333333333335,
+              "cp95": [
+                0.02327184100468237,
+                0.07296146422028219
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 0,
+              "rate": 0.0,
+              "cp95": [
+                0.0,
+                0.012220974694293552
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 2,
+              "rate": 0.006666666666666667,
+              "cp95": [
+                0.0008083864127997911,
+                0.02387349757217368
+              ]
+            },
+            "R0_nominal": {
+              "count": 298,
+              "rate": 0.9933333333333333,
+              "cp95": [
+                0.9761265024278263,
+                0.9991916135872002
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 183,
+              "rate": 0.61,
+              "cp95": [
+                0.5522746294011138,
+                0.6655299924980173
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 165,
+              "rate": 0.55,
+              "cp95": [
+                0.4917803784253171,
+                0.6072224454992493
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S2_cond_opposite"
+            ],
+            "count": 13,
+            "rate": 0.043333333333333335,
+            "simultaneous95": [
+              0.017758119134495178,
+              0.08599372364912425
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 165,
+            "rate": 0.55,
+            "simultaneous95": [
+              0.46946836753858917,
+              0.6287230258160915
+            ]
+          }
+        }
+      },
+      "inv_lci_tight": {
+        "fixed": {
+          "threshold": 1.6449,
+          "calibration_counts": {
+            "S0_nominal": 11,
+            "S1_adverse_main": 162,
+            "S2_cond_opposite": 299,
+            "S3_gain_timing": 21,
+            "S4_late_adverse": 154,
+            "R0_nominal": 300,
+            "R1_adverse_main": 298,
+            "R2_adverse_opposite": 17
+          },
+          "max_cal_false_alarm": 0.9966666666666667,
+          "test": {
+            "S0_nominal": {
+              "count": 14,
+              "rate": 0.04666666666666667,
+              "cp95": [
+                0.025744649467230946,
+                0.07705983810635875
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 151,
+              "rate": 0.5033333333333333,
+              "cp95": [
+                0.4452990678384876,
+                0.5613011324720791
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 297,
+              "rate": 0.99,
+              "cp95": [
+                0.9710554887443074,
+                0.9979329927649077
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 28,
+              "rate": 0.09333333333333334,
+              "cp95": [
+                0.06291765926872077,
+                0.1320648258496484
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 169,
+              "rate": 0.5633333333333334,
+              "cp95": [
+                0.5051513681360885,
+                0.620252068176669
+              ]
+            },
+            "R0_nominal": {
+              "count": 300,
+              "rate": 1.0,
+              "cp95": [
+                0.9877790253057065,
+                1.0
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 296,
+              "rate": 0.9866666666666667,
+              "cp95": [
+                0.9662151037380822,
+                0.9963554859479334
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 19,
+              "rate": 0.06333333333333334,
+              "cp95": [
+                0.03855801982837607,
+                0.0971381966071202
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S2_cond_opposite"
+            ],
+            "count": 297,
+            "rate": 0.99,
+            "simultaneous95": [
+              0.9618947088481808,
+              0.9990467814404485
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 19,
+            "rate": 0.06333333333333334,
+            "simultaneous95": [
+              0.031183946326979798,
+              0.11168067848924831
+            ]
+          }
+        },
+        "single_s1": {
+          "threshold": 3.316241512058705,
+          "calibration_counts": {
+            "S0_nominal": 0,
+            "S1_adverse_main": 15,
+            "S2_cond_opposite": 231,
+            "S3_gain_timing": 0,
+            "S4_late_adverse": 13,
+            "R0_nominal": 299,
+            "R1_adverse_main": 223,
+            "R2_adverse_opposite": 1
+          },
+          "max_cal_false_alarm": 0.77,
+          "test": {
+            "S0_nominal": {
+              "count": 0,
+              "rate": 0.0,
+              "cp95": [
+                0.0,
+                0.012220974694293552
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 10,
+              "rate": 0.03333333333333333,
+              "cp95": [
+                0.016098167562619323,
+                0.06044532220126553
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 207,
+              "rate": 0.69,
+              "cp95": [
+                0.6343060705847196,
+                0.7418942653662333
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 0,
+              "rate": 0.0,
+              "cp95": [
+                0.0,
+                0.012220974694293552
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 19,
+              "rate": 0.06333333333333334,
+              "cp95": [
+                0.03855801982837607,
+                0.0971381966071202
+              ]
+            },
+            "R0_nominal": {
+              "count": 299,
+              "rate": 0.9966666666666667,
+              "cp95": [
+                0.981568747951932,
+                0.9999156108676822
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 235,
+              "rate": 0.7833333333333333,
+              "cp95": [
+                0.7323581047812833,
+                0.8286155124660909
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 0,
+              "rate": 0.0,
+              "cp95": [
+                0.0,
+                0.012220974694293552
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S2_cond_opposite"
+            ],
+            "count": 207,
+            "rate": 0.69,
+            "simultaneous95": [
+              0.6123760843293702,
+              0.7607376698245795
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 0,
+            "rate": 0.0,
+            "simultaneous95": [
+              0.0,
+              0.019044062818792905
+            ]
+          }
+        },
+        "minimax": {
+          "threshold": 5.578582555632945,
+          "calibration_counts": {
+            "S0_nominal": 0,
+            "S1_adverse_main": 0,
+            "S2_cond_opposite": 15,
+            "S3_gain_timing": 0,
+            "S4_late_adverse": 0,
+            "R0_nominal": 164,
+            "R1_adverse_main": 13,
+            "R2_adverse_opposite": 0
+          },
+          "max_cal_false_alarm": 0.05,
+          "test": {
+            "S0_nominal": {
+              "count": 0,
+              "rate": 0.0,
+              "cp95": [
+                0.0,
+                0.012220974694293552
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 0,
+              "rate": 0.0,
+              "cp95": [
+                0.0,
+                0.012220974694293552
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 11,
+              "rate": 0.03666666666666667,
+              "cp95": [
+                0.01844346081245977,
+                0.06465851819629824
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 0,
+              "rate": 0.0,
+              "cp95": [
+                0.0,
+                0.012220974694293552
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 0,
+              "rate": 0.0,
+              "cp95": [
+                0.0,
+                0.012220974694293552
+              ]
+            },
+            "R0_nominal": {
+              "count": 168,
+              "rate": 0.56,
+              "cp95": [
+                0.5018048083724924,
+                0.6169984834544247
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 24,
+              "rate": 0.08,
+              "cp95": [
+                0.051928639336606984,
+                0.11669591648491244
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 0,
+              "rate": 0.0,
+              "cp95": [
+                0.0,
+                0.012220974694293552
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S2_cond_opposite"
+            ],
+            "count": 11,
+            "rate": 0.03666666666666667,
+            "simultaneous95": [
+              0.013642198893214658,
+              0.07709679465911448
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 0,
+            "rate": 0.0,
+            "simultaneous95": [
+              0.0,
+              0.019044062818792905
+            ]
+          }
+        }
+      },
+      "linear": {
+        "fixed": {
+          "threshold": 2.803819146955,
+          "calibration_counts": {
+            "S0_nominal": 0,
+            "S1_adverse_main": 5,
+            "S2_cond_opposite": 0,
+            "S3_gain_timing": 1,
+            "S4_late_adverse": 12,
+            "R0_nominal": 237,
+            "R1_adverse_main": 199,
+            "R2_adverse_opposite": 175
+          },
+          "max_cal_false_alarm": 0.04,
+          "test": {
+            "S0_nominal": {
+              "count": 1,
+              "rate": 0.0033333333333333335,
+              "cp95": [
+                8.438913231780044e-05,
+                0.018431252048067902
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 5,
+              "rate": 0.016666666666666666,
+              "cp95": [
+                0.005433205315105251,
+                0.03846374496499645
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 2,
+              "rate": 0.006666666666666667,
+              "cp95": [
+                0.0008083864127997911,
+                0.02387349757217368
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 4,
+              "rate": 0.013333333333333334,
+              "cp95": [
+                0.0036445140520665214,
+                0.03378489626191786
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 6,
+              "rate": 0.02,
+              "cp95": [
+                0.00737416200172641,
+                0.043021082673516856
+              ]
+            },
+            "R0_nominal": {
+              "count": 225,
+              "rate": 0.75,
+              "cp95": [
+                0.6970059979539662,
+                0.7979812553984483
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 210,
+              "rate": 0.7,
+              "cp95": [
+                0.6446804955369392,
+                0.751318423475953
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 167,
+              "rate": 0.5566666666666666,
+              "cp95": [
+                0.4984607939846723,
+                0.6137423473803303
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S4_late_adverse"
+            ],
+            "count": 6,
+            "rate": 0.02,
+            "simultaneous95": [
+              0.004671660813791182,
+              0.053653439419436684
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 167,
+            "rate": 0.5566666666666666,
+            "simultaneous95": [
+              0.47612574705525934,
+              0.6351577549160548
+            ]
+          }
+        },
+        "single_s1": {
+          "threshold": 2.4686204118651656,
+          "calibration_counts": {
+            "S0_nominal": 1,
+            "S1_adverse_main": 15,
+            "S2_cond_opposite": 0,
+            "S3_gain_timing": 3,
+            "S4_late_adverse": 19,
+            "R0_nominal": 260,
+            "R1_adverse_main": 238,
+            "R2_adverse_opposite": 198
+          },
+          "max_cal_false_alarm": 0.06333333333333334,
+          "test": {
+            "S0_nominal": {
+              "count": 4,
+              "rate": 0.013333333333333334,
+              "cp95": [
+                0.0036445140520665214,
+                0.03378489626191786
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 17,
+              "rate": 0.056666666666666664,
+              "cp95": [
+                0.0333533115166846,
+                0.08918040443416297
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 6,
+              "rate": 0.02,
+              "cp95": [
+                0.00737416200172641,
+                0.043021082673516856
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 7,
+              "rate": 0.023333333333333334,
+              "cp95": [
+                0.009431502061794628,
+                0.047482565029781876
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 18,
+              "rate": 0.06,
+              "cp95": [
+                0.03594387441513879,
+                0.09317029607198864
+              ]
+            },
+            "R0_nominal": {
+              "count": 247,
+              "rate": 0.8233333333333334,
+              "cp95": [
+                0.7753731132586066,
+                0.8647743829185945
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 243,
+              "rate": 0.81,
+              "cp95": [
+                0.760955171642875,
+                0.8528025237104743
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 206,
+              "rate": 0.6866666666666666,
+              "cp95": [
+                0.6308542347608733,
+                0.7387465187304172
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S4_late_adverse"
+            ],
+            "count": 18,
+            "rate": 0.06,
+            "simultaneous95": [
+              0.028856320874210195,
+              0.10748406648899739
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 206,
+            "rate": 0.6866666666666666,
+            "simultaneous95": [
+              0.6088925736198234,
+              0.7576758753450489
+            ]
+          }
+        },
+        "minimax": {
+          "threshold": 2.5039440690524946,
+          "calibration_counts": {
+            "S0_nominal": 1,
+            "S1_adverse_main": 11,
+            "S2_cond_opposite": 0,
+            "S3_gain_timing": 3,
+            "S4_late_adverse": 15,
+            "R0_nominal": 257,
+            "R1_adverse_main": 233,
+            "R2_adverse_opposite": 193
+          },
+          "max_cal_false_alarm": 0.05,
+          "test": {
+            "S0_nominal": {
+              "count": 2,
+              "rate": 0.006666666666666667,
+              "cp95": [
+                0.0008083864127997911,
+                0.02387349757217368
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 14,
+              "rate": 0.04666666666666667,
+              "cp95": [
+                0.025744649467230946,
+                0.07705983810635875
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 4,
+              "rate": 0.013333333333333334,
+              "cp95": [
+                0.0036445140520665214,
+                0.03378489626191786
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 7,
+              "rate": 0.023333333333333334,
+              "cp95": [
+                0.009431502061794628,
+                0.047482565029781876
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 18,
+              "rate": 0.06,
+              "cp95": [
+                0.03594387441513879,
+                0.09317029607198864
+              ]
+            },
+            "R0_nominal": {
+              "count": 243,
+              "rate": 0.81,
+              "cp95": [
+                0.760955171642875,
+                0.8528025237104743
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 242,
+              "rate": 0.8066666666666666,
+              "cp95": [
+                0.7573636836891566,
+                0.849796304925403
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 204,
+              "rate": 0.68,
+              "cp95": [
+                0.6239598587634911,
+                0.732441652771838
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S4_late_adverse"
+            ],
+            "count": 18,
+            "rate": 0.06,
+            "simultaneous95": [
+              0.028856320874210195,
+              0.10748406648899739
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 204,
+            "rate": 0.68,
+            "simultaneous95": [
+              0.6019384414952929,
+              0.7515392973369107
+            ]
+          }
+        }
+      },
+      "quadratic": {
+        "fixed": {
+          "threshold": 1.64511362695148,
+          "calibration_counts": {
+            "S0_nominal": 2,
+            "S1_adverse_main": 10,
+            "S2_cond_opposite": 11,
+            "S3_gain_timing": 3,
+            "S4_late_adverse": 13,
+            "R0_nominal": 298,
+            "R1_adverse_main": 239,
+            "R2_adverse_opposite": 232
+          },
+          "max_cal_false_alarm": 0.043333333333333335,
+          "test": {
+            "S0_nominal": {
+              "count": 3,
+              "rate": 0.01,
+              "cp95": [
+                0.0020670072350923163,
+                0.02894451125569259
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 10,
+              "rate": 0.03333333333333333,
+              "cp95": [
+                0.016098167562619323,
+                0.06044532220126553
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 9,
+              "rate": 0.03,
+              "cp95": [
+                0.013807819555525977,
+                0.05618354824161587
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 5,
+              "rate": 0.016666666666666666,
+              "cp95": [
+                0.005433205315105251,
+                0.03846374496499645
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 8,
+              "rate": 0.02666666666666667,
+              "cp95": [
+                0.01158156775433392,
+                0.05186581196093093
+              ]
+            },
+            "R0_nominal": {
+              "count": 296,
+              "rate": 0.9866666666666667,
+              "cp95": [
+                0.9662151037380822,
+                0.9963554859479334
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 250,
+              "rate": 0.8333333333333334,
+              "cp95": [
+                0.7862443212000801,
+                0.8736943081113326
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 244,
+              "rate": 0.8133333333333334,
+              "cp95": [
+                0.7645517532127023,
+                0.8558035508145175
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S1_adverse_main"
+            ],
+            "count": 10,
+            "rate": 0.03333333333333333,
+            "simultaneous95": [
+              0.011676044731791749,
+              0.07256390832650508
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 244,
+            "rate": 0.8133333333333334,
+            "simultaneous95": [
+              0.7447695507596818,
+              0.8704824950728991
+            ]
+          }
+        },
+        "single_s1": {
+          "threshold": 1.4806805039257682,
+          "calibration_counts": {
+            "S0_nominal": 3,
+            "S1_adverse_main": 15,
+            "S2_cond_opposite": 14,
+            "S3_gain_timing": 5,
+            "S4_late_adverse": 20,
+            "R0_nominal": 299,
+            "R1_adverse_main": 252,
+            "R2_adverse_opposite": 240
+          },
+          "max_cal_false_alarm": 0.06666666666666667,
+          "test": {
+            "S0_nominal": {
+              "count": 4,
+              "rate": 0.013333333333333334,
+              "cp95": [
+                0.0036445140520665214,
+                0.03378489626191786
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 15,
+              "rate": 0.05,
+              "cp95": [
+                0.02825120196849638,
+                0.08112735717076422
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 11,
+              "rate": 0.03666666666666667,
+              "cp95": [
+                0.01844346081245977,
+                0.06465851819629824
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 7,
+              "rate": 0.023333333333333334,
+              "cp95": [
+                0.009431502061794628,
+                0.047482565029781876
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 18,
+              "rate": 0.06,
+              "cp95": [
+                0.03594387441513879,
+                0.09317029607198864
+              ]
+            },
+            "R0_nominal": {
+              "count": 298,
+              "rate": 0.9933333333333333,
+              "cp95": [
+                0.9761265024278263,
+                0.9991916135872002
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 261,
+              "rate": 0.87,
+              "cp95": [
+                0.8265951605527668,
+                0.9058988093684294
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 261,
+              "rate": 0.87,
+              "cp95": [
+                0.8265951605527668,
+                0.9058988093684294
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S4_late_adverse"
+            ],
+            "count": 18,
+            "rate": 0.06,
+            "simultaneous95": [
+              0.028856320874210195,
+              0.10748406648899739
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R1_adverse_main",
+              "R2_adverse_opposite"
+            ],
+            "count": 261,
+            "rate": 0.87,
+            "simultaneous95": [
+              0.8086466268976436,
+              0.9178067740587377
+            ]
+          }
+        },
+        "minimax": {
+          "threshold": 1.609274540931021,
+          "calibration_counts": {
+            "S0_nominal": 2,
+            "S1_adverse_main": 11,
+            "S2_cond_opposite": 11,
+            "S3_gain_timing": 3,
+            "S4_late_adverse": 15,
+            "R0_nominal": 298,
+            "R1_adverse_main": 242,
+            "R2_adverse_opposite": 232
+          },
+          "max_cal_false_alarm": 0.05,
+          "test": {
+            "S0_nominal": {
+              "count": 3,
+              "rate": 0.01,
+              "cp95": [
+                0.0020670072350923163,
+                0.02894451125569259
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 12,
+              "rate": 0.04,
+              "cp95": [
+                0.020836576306413706,
+                0.0688289881894961
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 9,
+              "rate": 0.03,
+              "cp95": [
+                0.013807819555525977,
+                0.05618354824161587
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 6,
+              "rate": 0.02,
+              "cp95": [
+                0.00737416200172641,
+                0.043021082673516856
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 11,
+              "rate": 0.03666666666666667,
+              "cp95": [
+                0.01844346081245977,
+                0.06465851819629824
+              ]
+            },
+            "R0_nominal": {
+              "count": 296,
+              "rate": 0.9866666666666667,
+              "cp95": [
+                0.9662151037380822,
+                0.9963554859479334
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 250,
+              "rate": 0.8333333333333334,
+              "cp95": [
+                0.7862443212000801,
+                0.8736943081113326
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 246,
+              "rate": 0.82,
+              "cp95": [
+                0.7717606138551037,
+                0.8617895954148328
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S1_adverse_main"
+            ],
+            "count": 12,
+            "rate": 0.04,
+            "simultaneous95": [
+              0.015671985138879813,
+              0.08157126173895941
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 246,
+            "rate": 0.82,
+            "simultaneous95": [
+              0.7521594528803737,
+              0.8761777616384475
+            ]
+          }
+        }
+      }
+    },
+    "late_7_20": {
+      "inv_indep": {
+        "fixed": {
+          "threshold": 1.6449,
+          "calibration_counts": {
+            "S0_nominal": 10,
+            "S1_adverse_main": 22,
+            "S2_cond_opposite": 34,
+            "S3_gain_timing": 9,
+            "S4_late_adverse": 28,
+            "R0_nominal": 298,
+            "R1_adverse_main": 264,
+            "R2_adverse_opposite": 266
+          },
+          "max_cal_false_alarm": 0.11333333333333333,
+          "test": {
+            "S0_nominal": {
+              "count": 7,
+              "rate": 0.023333333333333334,
+              "cp95": [
+                0.009431502061794628,
+                0.047482565029781876
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 24,
+              "rate": 0.08,
+              "cp95": [
+                0.051928639336606984,
+                0.11669591648491244
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 22,
+              "rate": 0.07333333333333333,
+              "cp95": [
+                0.046525664384785115,
+                0.10892446451689586
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 11,
+              "rate": 0.03666666666666667,
+              "cp95": [
+                0.01844346081245977,
+                0.06465851819629824
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 30,
+              "rate": 0.1,
+              "cp95": [
+                0.06849168449107347,
+                0.13967330735510225
+              ]
+            },
+            "R0_nominal": {
+              "count": 297,
+              "rate": 0.99,
+              "cp95": [
+                0.9710554887443074,
+                0.9979329927649077
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 276,
+              "rate": 0.92,
+              "cp95": [
+                0.8833040835150876,
+                0.948071360663393
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 275,
+              "rate": 0.9166666666666666,
+              "cp95": [
+                0.879441263124065,
+                0.945345724121591
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S4_late_adverse"
+            ],
+            "count": 30,
+            "rate": 0.1,
+            "simultaneous95": [
+              0.058395465829362225,
+              0.15631250376031858
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 275,
+            "rate": 0.9166666666666666,
+            "simultaneous95": [
+              0.86367208396661,
+              0.9542896699373575
+            ]
+          }
+        },
+        "single_s1": {
+          "threshold": 1.7420040693056826,
+          "calibration_counts": {
+            "S0_nominal": 8,
+            "S1_adverse_main": 15,
+            "S2_cond_opposite": 26,
+            "S3_gain_timing": 8,
+            "S4_late_adverse": 21,
+            "R0_nominal": 296,
+            "R1_adverse_main": 259,
+            "R2_adverse_opposite": 258
+          },
+          "max_cal_false_alarm": 0.08666666666666667,
+          "test": {
+            "S0_nominal": {
+              "count": 5,
+              "rate": 0.016666666666666666,
+              "cp95": [
+                0.005433205315105251,
+                0.03846374496499645
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 16,
+              "rate": 0.05333333333333334,
+              "cp95": [
+                0.030788319773478054,
+                0.08516676490951425
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 20,
+              "rate": 0.06666666666666667,
+              "cp95": [
+                0.0411940162138987,
+                0.10108564521140828
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 9,
+              "rate": 0.03,
+              "cp95": [
+                0.013807819555525977,
+                0.05618354824161587
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 19,
+              "rate": 0.06333333333333334,
+              "cp95": [
+                0.03855801982837607,
+                0.0971381966071202
+              ]
+            },
+            "R0_nominal": {
+              "count": 295,
+              "rate": 0.9833333333333333,
+              "cp95": [
+                0.9615362550350035,
+                0.9945667946848947
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 272,
+              "rate": 0.9066666666666666,
+              "cp95": [
+                0.8679351741503515,
+                0.9370823407312793
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 268,
+              "rate": 0.8933333333333333,
+              "cp95": [
+                0.8527629835794566,
+                0.9258876405267119
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S2_cond_opposite"
+            ],
+            "count": 20,
+            "rate": 0.06666666666666667,
+            "simultaneous95": [
+              0.03354129448922515,
+              0.11584916088685056
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 268,
+            "rate": 0.8933333333333333,
+            "simultaneous95": [
+              0.8358069756573289,
+              0.9364128595653469
+            ]
+          }
+        },
+        "minimax": {
+          "threshold": 2.0391144949776914,
+          "calibration_counts": {
+            "S0_nominal": 1,
+            "S1_adverse_main": 5,
+            "S2_cond_opposite": 12,
+            "S3_gain_timing": 3,
+            "S4_late_adverse": 15,
+            "R0_nominal": 289,
+            "R1_adverse_main": 243,
+            "R2_adverse_opposite": 228
+          },
+          "max_cal_false_alarm": 0.05,
+          "test": {
+            "S0_nominal": {
+              "count": 2,
+              "rate": 0.006666666666666667,
+              "cp95": [
+                0.0008083864127997911,
+                0.02387349757217368
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 4,
+              "rate": 0.013333333333333334,
+              "cp95": [
+                0.0036445140520665214,
+                0.03378489626191786
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 10,
+              "rate": 0.03333333333333333,
+              "cp95": [
+                0.016098167562619323,
+                0.06044532220126553
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 3,
+              "rate": 0.01,
+              "cp95": [
+                0.0020670072350923163,
+                0.02894451125569259
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 9,
+              "rate": 0.03,
+              "cp95": [
+                0.013807819555525977,
+                0.05618354824161587
+              ]
+            },
+            "R0_nominal": {
+              "count": 291,
+              "rate": 0.97,
+              "cp95": [
+                0.9438164517583841,
+                0.986192180444474
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 248,
+              "rate": 0.8266666666666667,
+              "cp95": [
+                0.7789911475525246,
+                0.8677535180962954
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 244,
+              "rate": 0.8133333333333334,
+              "cp95": [
+                0.7645517532127023,
+                0.8558035508145175
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S2_cond_opposite"
+            ],
+            "count": 10,
+            "rate": 0.03333333333333333,
+            "simultaneous95": [
+              0.011676044731791749,
+              0.07256390832650508
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 244,
+            "rate": 0.8133333333333334,
+            "simultaneous95": [
+              0.7447695507596818,
+              0.8704824950728991
+            ]
+          }
+        }
+      },
+      "inv_lci_moderate": {
+        "fixed": {
+          "threshold": 1.6449,
+          "calibration_counts": {
+            "S0_nominal": 9,
+            "S1_adverse_main": 32,
+            "S2_cond_opposite": 111,
+            "S3_gain_timing": 14,
+            "S4_late_adverse": 39,
+            "R0_nominal": 300,
+            "R1_adverse_main": 276,
+            "R2_adverse_opposite": 242
+          },
+          "max_cal_false_alarm": 0.37,
+          "test": {
+            "S0_nominal": {
+              "count": 7,
+              "rate": 0.023333333333333334,
+              "cp95": [
+                0.009431502061794628,
+                0.047482565029781876
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 36,
+              "rate": 0.12,
+              "cp95": [
+                0.0854788022917196,
+                0.1622439423302429
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 92,
+              "rate": 0.30666666666666664,
+              "cp95": [
+                0.25496114899898825,
+                0.362238959388464
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 17,
+              "rate": 0.056666666666666664,
+              "cp95": [
+                0.0333533115166846,
+                0.08918040443416297
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 42,
+              "rate": 0.14,
+              "cp95": [
+                0.10279799983117278,
+                0.18449355992106653
+              ]
+            },
+            "R0_nominal": {
+              "count": 300,
+              "rate": 1.0,
+              "cp95": [
+                0.9877790253057065,
+                1.0
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 281,
+              "rate": 0.9366666666666666,
+              "cp95": [
+                0.9028618033928798,
+                0.961441980171624
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 251,
+              "rate": 0.8366666666666667,
+              "cp95": [
+                0.7898797262007553,
+                0.8766556848329353
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S2_cond_opposite"
+            ],
+            "count": 92,
+            "rate": 0.30666666666666664,
+            "simultaneous95": [
+              0.23620491612984543,
+              0.38413605921099425
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 251,
+            "rate": 0.8366666666666667,
+            "simultaneous95": [
+              0.7707684275863212,
+              0.890279112990844
+            ]
+          }
+        },
+        "single_s1": {
+          "threshold": 1.99463499866126,
+          "calibration_counts": {
+            "S0_nominal": 4,
+            "S1_adverse_main": 15,
+            "S2_cond_opposite": 75,
+            "S3_gain_timing": 4,
+            "S4_late_adverse": 18,
+            "R0_nominal": 300,
+            "R1_adverse_main": 254,
+            "R2_adverse_opposite": 207
+          },
+          "max_cal_false_alarm": 0.25,
+          "test": {
+            "S0_nominal": {
+              "count": 4,
+              "rate": 0.013333333333333334,
+              "cp95": [
+                0.0036445140520665214,
+                0.03378489626191786
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 13,
+              "rate": 0.043333333333333335,
+              "cp95": [
+                0.02327184100468237,
+                0.07296146422028219
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 59,
+              "rate": 0.19666666666666666,
+              "cp95": [
+                0.15321500280412184,
+                0.24622280922883638
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 8,
+              "rate": 0.02666666666666667,
+              "cp95": [
+                0.01158156775433392,
+                0.05186581196093093
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 22,
+              "rate": 0.07333333333333333,
+              "cp95": [
+                0.046525664384785115,
+                0.10892446451689586
+              ]
+            },
+            "R0_nominal": {
+              "count": 300,
+              "rate": 1.0,
+              "cp95": [
+                0.9877790253057065,
+                1.0
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 260,
+              "rate": 0.8666666666666667,
+              "cp95": [
+                0.8228912374321319,
+                0.9030077850556788
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 220,
+              "rate": 0.7333333333333333,
+              "cp95": [
+                0.6794762648433987,
+                0.7825158527206179
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S2_cond_opposite"
+            ],
+            "count": 59,
+            "rate": 0.19666666666666666,
+            "simultaneous95": [
+              0.13811498644208428,
+              0.26626167912627746
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 220,
+            "rate": 0.7333333333333333,
+            "simultaneous95": [
+              0.658072561039206,
+              0.8001265555088601
+            ]
+          }
+        },
+        "minimax": {
+          "threshold": 2.9376431314016775,
+          "calibration_counts": {
+            "S0_nominal": 0,
+            "S1_adverse_main": 1,
+            "S2_cond_opposite": 15,
+            "S3_gain_timing": 0,
+            "S4_late_adverse": 3,
+            "R0_nominal": 292,
+            "R1_adverse_main": 151,
+            "R2_adverse_opposite": 90
+          },
+          "max_cal_false_alarm": 0.05,
+          "test": {
+            "S0_nominal": {
+              "count": 0,
+              "rate": 0.0,
+              "cp95": [
+                0.0,
+                0.012220974694293552
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 1,
+              "rate": 0.0033333333333333335,
+              "cp95": [
+                8.438913231780044e-05,
+                0.018431252048067902
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 11,
+              "rate": 0.03666666666666667,
+              "cp95": [
+                0.01844346081245977,
+                0.06465851819629824
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 0,
+              "rate": 0.0,
+              "cp95": [
+                0.0,
+                0.012220974694293552
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 1,
+              "rate": 0.0033333333333333335,
+              "cp95": [
+                8.438913231780044e-05,
+                0.018431252048067902
+              ]
+            },
+            "R0_nominal": {
+              "count": 289,
+              "rate": 0.9633333333333334,
+              "cp95": [
+                0.9353414818037018,
+                0.9815565391875403
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 155,
+              "rate": 0.5166666666666667,
+              "cp95": [
+                0.4585293985393716,
+                0.5744715966011225
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 88,
+              "rate": 0.29333333333333333,
+              "cp95": [
+                0.24241500506652958,
+                0.3483871666072454
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S2_cond_opposite"
+            ],
+            "count": 11,
+            "rate": 0.03666666666666667,
+            "simultaneous95": [
+              0.013642198893214658,
+              0.07709679465911448
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 88,
+            "rate": 0.29333333333333333,
+            "simultaneous95": [
+              0.22401987653974842,
+              0.37014038656272147
+            ]
+          }
+        }
+      },
+      "inv_lci_tight": {
+        "fixed": {
+          "threshold": 1.6449,
+          "calibration_counts": {
+            "S0_nominal": 11,
+            "S1_adverse_main": 161,
+            "S2_cond_opposite": 299,
+            "S3_gain_timing": 27,
+            "S4_late_adverse": 166,
+            "R0_nominal": 300,
+            "R1_adverse_main": 298,
+            "R2_adverse_opposite": 5
+          },
+          "max_cal_false_alarm": 0.9966666666666667,
+          "test": {
+            "S0_nominal": {
+              "count": 13,
+              "rate": 0.043333333333333335,
+              "cp95": [
+                0.02327184100468237,
+                0.07296146422028219
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 154,
+              "rate": 0.5133333333333333,
+              "cp95": [
+                0.4552180731414468,
+                0.5711827248955996
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 299,
+              "rate": 0.9966666666666667,
+              "cp95": [
+                0.981568747951932,
+                0.9999156108676822
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 32,
+              "rate": 0.10666666666666667,
+              "cp95": [
+                0.0741123594732881,
+                0.1472370164205434
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 178,
+              "rate": 0.5933333333333334,
+              "cp95": [
+                0.5353860928839491,
+                0.6494183142327218
+              ]
+            },
+            "R0_nominal": {
+              "count": 300,
+              "rate": 1.0,
+              "cp95": [
+                0.9877790253057065,
+                1.0
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 297,
+              "rate": 0.99,
+              "cp95": [
+                0.9710554887443074,
+                0.9979329927649077
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 3,
+              "rate": 0.01,
+              "cp95": [
+                0.0020670072350923163,
+                0.02894451125569259
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S2_cond_opposite"
+            ],
+            "count": 299,
+            "rate": 0.9966666666666667,
+            "simultaneous95": [
+              0.9737683221558289,
+              0.9999895670777269
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 3,
+            "rate": 0.01,
+            "simultaneous95": [
+              0.0009532185595515371,
+              0.03810529115181906
+            ]
+          }
+        },
+        "single_s1": {
+          "threshold": 3.252620191999683,
+          "calibration_counts": {
+            "S0_nominal": 0,
+            "S1_adverse_main": 15,
+            "S2_cond_opposite": 262,
+            "S3_gain_timing": 0,
+            "S4_late_adverse": 15,
+            "R0_nominal": 297,
+            "R1_adverse_main": 234,
+            "R2_adverse_opposite": 1
+          },
+          "max_cal_false_alarm": 0.8733333333333333,
+          "test": {
+            "S0_nominal": {
+              "count": 0,
+              "rate": 0.0,
+              "cp95": [
+                0.0,
+                0.012220974694293552
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 13,
+              "rate": 0.043333333333333335,
+              "cp95": [
+                0.02327184100468237,
+                0.07296146422028219
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 250,
+              "rate": 0.8333333333333334,
+              "cp95": [
+                0.7862443212000801,
+                0.8736943081113326
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 0,
+              "rate": 0.0,
+              "cp95": [
+                0.0,
+                0.012220974694293552
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 22,
+              "rate": 0.07333333333333333,
+              "cp95": [
+                0.046525664384785115,
+                0.10892446451689586
+              ]
+            },
+            "R0_nominal": {
+              "count": 298,
+              "rate": 0.9933333333333333,
+              "cp95": [
+                0.9761265024278263,
+                0.9991916135872002
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 243,
+              "rate": 0.81,
+              "cp95": [
+                0.760955171642875,
+                0.8528025237104743
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 0,
+              "rate": 0.0,
+              "cp95": [
+                0.0,
+                0.012220974694293552
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S2_cond_opposite"
+            ],
+            "count": 250,
+            "rate": 0.8333333333333334,
+            "simultaneous95": [
+              0.7670306017805955,
+              0.8874751984833571
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 0,
+            "rate": 0.0,
+            "simultaneous95": [
+              0.0,
+              0.019044062818792905
+            ]
+          }
+        },
+        "minimax": {
+          "threshold": 5.92504352753625,
+          "calibration_counts": {
+            "S0_nominal": 0,
+            "S1_adverse_main": 0,
+            "S2_cond_opposite": 15,
+            "S3_gain_timing": 0,
+            "S4_late_adverse": 0,
+            "R0_nominal": 119,
+            "R1_adverse_main": 6,
+            "R2_adverse_opposite": 0
+          },
+          "max_cal_false_alarm": 0.05,
+          "test": {
+            "S0_nominal": {
+              "count": 0,
+              "rate": 0.0,
+              "cp95": [
+                0.0,
+                0.012220974694293552
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 0,
+              "rate": 0.0,
+              "cp95": [
+                0.0,
+                0.012220974694293552
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 13,
+              "rate": 0.043333333333333335,
+              "cp95": [
+                0.02327184100468237,
+                0.07296146422028219
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 0,
+              "rate": 0.0,
+              "cp95": [
+                0.0,
+                0.012220974694293552
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 0,
+              "rate": 0.0,
+              "cp95": [
+                0.0,
+                0.012220974694293552
+              ]
+            },
+            "R0_nominal": {
+              "count": 104,
+              "rate": 0.3466666666666667,
+              "cp95": [
+                0.29289910212340264,
+                0.40349726918357987
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 11,
+              "rate": 0.03666666666666667,
+              "cp95": [
+                0.01844346081245977,
+                0.06465851819629824
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 0,
+              "rate": 0.0,
+              "cp95": [
+                0.0,
+                0.012220974694293552
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S2_cond_opposite"
+            ],
+            "count": 13,
+            "rate": 0.043333333333333335,
+            "simultaneous95": [
+              0.017758119134495178,
+              0.08599372364912425
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 0,
+            "rate": 0.0,
+            "simultaneous95": [
+              0.0,
+              0.019044062818792905
+            ]
+          }
+        }
+      },
+      "linear": {
+        "fixed": {
+          "threshold": 2.6293049843651,
+          "calibration_counts": {
+            "S0_nominal": 2,
+            "S1_adverse_main": 6,
+            "S2_cond_opposite": 1,
+            "S3_gain_timing": 1,
+            "S4_late_adverse": 9,
+            "R0_nominal": 200,
+            "R1_adverse_main": 169,
+            "R2_adverse_opposite": 144
+          },
+          "max_cal_false_alarm": 0.03,
+          "test": {
+            "S0_nominal": {
+              "count": 1,
+              "rate": 0.0033333333333333335,
+              "cp95": [
+                8.438913231780044e-05,
+                0.018431252048067902
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 8,
+              "rate": 0.02666666666666667,
+              "cp95": [
+                0.01158156775433392,
+                0.05186581196093093
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 1,
+              "rate": 0.0033333333333333335,
+              "cp95": [
+                8.438913231780044e-05,
+                0.018431252048067902
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 6,
+              "rate": 0.02,
+              "cp95": [
+                0.00737416200172641,
+                0.043021082673516856
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 6,
+              "rate": 0.02,
+              "cp95": [
+                0.00737416200172641,
+                0.043021082673516856
+              ]
+            },
+            "R0_nominal": {
+              "count": 190,
+              "rate": 0.6333333333333333,
+              "cp95": [
+                0.5760315247050072,
+                0.6879728822727105
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 182,
+              "rate": 0.6066666666666667,
+              "cp95": [
+                0.5488916092399879,
+                0.6623129918256636
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 143,
+              "rate": 0.4766666666666667,
+              "cp95": [
+                0.4189581580700267,
+                0.5348404577247353
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S1_adverse_main"
+            ],
+            "count": 8,
+            "rate": 0.02666666666666667,
+            "simultaneous95": [
+              0.007973258369967755,
+              0.063289148060194
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 143,
+            "rate": 0.4766666666666667,
+            "simultaneous95": [
+              0.39715597421098037,
+              0.5570212888543307
+            ]
+          }
+        },
+        "single_s1": {
+          "threshold": 2.2339235135863893,
+          "calibration_counts": {
+            "S0_nominal": 4,
+            "S1_adverse_main": 15,
+            "S2_cond_opposite": 4,
+            "S3_gain_timing": 7,
+            "S4_late_adverse": 15,
+            "R0_nominal": 250,
+            "R1_adverse_main": 213,
+            "R2_adverse_opposite": 197
+          },
+          "max_cal_false_alarm": 0.05,
+          "test": {
+            "S0_nominal": {
+              "count": 1,
+              "rate": 0.0033333333333333335,
+              "cp95": [
+                8.438913231780044e-05,
+                0.018431252048067902
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 14,
+              "rate": 0.04666666666666667,
+              "cp95": [
+                0.025744649467230946,
+                0.07705983810635875
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 2,
+              "rate": 0.006666666666666667,
+              "cp95": [
+                0.0008083864127997911,
+                0.02387349757217368
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 10,
+              "rate": 0.03333333333333333,
+              "cp95": [
+                0.016098167562619323,
+                0.06044532220126553
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 13,
+              "rate": 0.043333333333333335,
+              "cp95": [
+                0.02327184100468237,
+                0.07296146422028219
+              ]
+            },
+            "R0_nominal": {
+              "count": 226,
+              "rate": 0.7533333333333333,
+              "cp95": [
+                0.7005231739258393,
+                0.801062966885869
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 218,
+              "rate": 0.7266666666666667,
+              "cp95": [
+                0.6724897252242379,
+                0.7763040405497257
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 195,
+              "rate": 0.65,
+              "cp95": [
+                0.59308376792169,
+                0.7039200340006996
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S1_adverse_main"
+            ],
+            "count": 14,
+            "rate": 0.04666666666666667,
+            "simultaneous95": [
+              0.019894637513933795,
+              0.09036946331198865
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 195,
+            "rate": 0.65,
+            "simultaneous95": [
+              0.5708509113956933,
+              0.7237171786285557
+            ]
+          }
+        },
+        "minimax": {
+          "threshold": 2.2438913720504567,
+          "calibration_counts": {
+            "S0_nominal": 4,
+            "S1_adverse_main": 15,
+            "S2_cond_opposite": 4,
+            "S3_gain_timing": 7,
+            "S4_late_adverse": 15,
+            "R0_nominal": 249,
+            "R1_adverse_main": 213,
+            "R2_adverse_opposite": 194
+          },
+          "max_cal_false_alarm": 0.05,
+          "test": {
+            "S0_nominal": {
+              "count": 1,
+              "rate": 0.0033333333333333335,
+              "cp95": [
+                8.438913231780044e-05,
+                0.018431252048067902
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 14,
+              "rate": 0.04666666666666667,
+              "cp95": [
+                0.025744649467230946,
+                0.07705983810635875
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 2,
+              "rate": 0.006666666666666667,
+              "cp95": [
+                0.0008083864127997911,
+                0.02387349757217368
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 10,
+              "rate": 0.03333333333333333,
+              "cp95": [
+                0.016098167562619323,
+                0.06044532220126553
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 13,
+              "rate": 0.043333333333333335,
+              "cp95": [
+                0.02327184100468237,
+                0.07296146422028219
+              ]
+            },
+            "R0_nominal": {
+              "count": 224,
+              "rate": 0.7466666666666667,
+              "cp95": [
+                0.6934926288671726,
+                0.7948956882940781
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 217,
+              "rate": 0.7233333333333334,
+              "cp95": [
+                0.6690017200987584,
+                0.7731928115959124
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 194,
+              "rate": 0.6466666666666666,
+              "cp95": [
+                0.5896676668291931,
+                0.7007362901413502
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S1_adverse_main"
+            ],
+            "count": 14,
+            "rate": 0.04666666666666667,
+            "simultaneous95": [
+              0.019894637513933795,
+              0.09036946331198865
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 194,
+            "rate": 0.6466666666666666,
+            "simultaneous95": [
+              0.5674169547270349,
+              0.7206054896731211
+            ]
+          }
+        }
+      },
+      "quadratic": {
+        "fixed": {
+          "threshold": 1.644955910972,
+          "calibration_counts": {
+            "S0_nominal": 3,
+            "S1_adverse_main": 7,
+            "S2_cond_opposite": 9,
+            "S3_gain_timing": 3,
+            "S4_late_adverse": 16,
+            "R0_nominal": 289,
+            "R1_adverse_main": 222,
+            "R2_adverse_opposite": 210
+          },
+          "max_cal_false_alarm": 0.05333333333333334,
+          "test": {
+            "S0_nominal": {
+              "count": 2,
+              "rate": 0.006666666666666667,
+              "cp95": [
+                0.0008083864127997911,
+                0.02387349757217368
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 11,
+              "rate": 0.03666666666666667,
+              "cp95": [
+                0.01844346081245977,
+                0.06465851819629824
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 8,
+              "rate": 0.02666666666666667,
+              "cp95": [
+                0.01158156775433392,
+                0.05186581196093093
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 6,
+              "rate": 0.02,
+              "cp95": [
+                0.00737416200172641,
+                0.043021082673516856
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 10,
+              "rate": 0.03333333333333333,
+              "cp95": [
+                0.016098167562619323,
+                0.06044532220126553
+              ]
+            },
+            "R0_nominal": {
+              "count": 289,
+              "rate": 0.9633333333333334,
+              "cp95": [
+                0.9353414818037018,
+                0.9815565391875403
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 233,
+              "rate": 0.7766666666666666,
+              "cp95": [
+                0.7252545118108171,
+                0.8225223189066584
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 225,
+              "rate": 0.75,
+              "cp95": [
+                0.6970059979539662,
+                0.7979812553984483
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S1_adverse_main"
+            ],
+            "count": 11,
+            "rate": 0.03666666666666667,
+            "simultaneous95": [
+              0.013642198893214658,
+              0.07709679465911448
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 225,
+            "rate": 0.75,
+            "simultaneous95": [
+              0.6758651809996044,
+              0.815056880885759
+            ]
+          }
+        },
+        "single_s1": {
+          "threshold": 1.4045829269966856,
+          "calibration_counts": {
+            "S0_nominal": 4,
+            "S1_adverse_main": 15,
+            "S2_cond_opposite": 17,
+            "S3_gain_timing": 5,
+            "S4_late_adverse": 22,
+            "R0_nominal": 294,
+            "R1_adverse_main": 249,
+            "R2_adverse_opposite": 229
+          },
+          "max_cal_false_alarm": 0.07333333333333333,
+          "test": {
+            "S0_nominal": {
+              "count": 4,
+              "rate": 0.013333333333333334,
+              "cp95": [
+                0.0036445140520665214,
+                0.03378489626191786
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 16,
+              "rate": 0.05333333333333334,
+              "cp95": [
+                0.030788319773478054,
+                0.08516676490951425
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 13,
+              "rate": 0.043333333333333335,
+              "cp95": [
+                0.02327184100468237,
+                0.07296146422028219
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 10,
+              "rate": 0.03333333333333333,
+              "cp95": [
+                0.016098167562619323,
+                0.06044532220126553
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 19,
+              "rate": 0.06333333333333334,
+              "cp95": [
+                0.03855801982837607,
+                0.0971381966071202
+              ]
+            },
+            "R0_nominal": {
+              "count": 297,
+              "rate": 0.99,
+              "cp95": [
+                0.9710554887443074,
+                0.9979329927649077
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 254,
+              "rate": 0.8466666666666667,
+              "cp95": [
+                0.8008229524007895,
+                0.8855019190562554
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 249,
+              "rate": 0.83,
+              "cp95": [
+                0.782614840329581,
+                0.8707268717065832
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S4_late_adverse"
+            ],
+            "count": 19,
+            "rate": 0.06333333333333334,
+            "simultaneous95": [
+              0.031183946326979798,
+              0.11168067848924831
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 249,
+            "rate": 0.83,
+            "simultaneous95": [
+              0.7633009746549582,
+              0.8846629152159572
+            ]
+          }
+        },
+        "minimax": {
+          "threshold": 1.695548326622526,
+          "calibration_counts": {
+            "S0_nominal": 2,
+            "S1_adverse_main": 6,
+            "S2_cond_opposite": 7,
+            "S3_gain_timing": 3,
+            "S4_late_adverse": 15,
+            "R0_nominal": 285,
+            "R1_adverse_main": 219,
+            "R2_adverse_opposite": 206
+          },
+          "max_cal_false_alarm": 0.05,
+          "test": {
+            "S0_nominal": {
+              "count": 2,
+              "rate": 0.006666666666666667,
+              "cp95": [
+                0.0008083864127997911,
+                0.02387349757217368
+              ]
+            },
+            "S1_adverse_main": {
+              "count": 8,
+              "rate": 0.02666666666666667,
+              "cp95": [
+                0.01158156775433392,
+                0.05186581196093093
+              ]
+            },
+            "S2_cond_opposite": {
+              "count": 7,
+              "rate": 0.023333333333333334,
+              "cp95": [
+                0.009431502061794628,
+                0.047482565029781876
+              ]
+            },
+            "S3_gain_timing": {
+              "count": 6,
+              "rate": 0.02,
+              "cp95": [
+                0.00737416200172641,
+                0.043021082673516856
+              ]
+            },
+            "S4_late_adverse": {
+              "count": 9,
+              "rate": 0.03,
+              "cp95": [
+                0.013807819555525977,
+                0.05618354824161587
+              ]
+            },
+            "R0_nominal": {
+              "count": 289,
+              "rate": 0.9633333333333334,
+              "cp95": [
+                0.9353414818037018,
+                0.9815565391875403
+              ]
+            },
+            "R1_adverse_main": {
+              "count": 228,
+              "rate": 0.76,
+              "cp95": [
+                0.7075691517013085,
+                0.8072146107483267
+              ]
+            },
+            "R2_adverse_opposite": {
+              "count": 222,
+              "rate": 0.74,
+              "cp95": [
+                0.6864771167527293,
+                0.7887131884646669
+              ]
+            }
+          },
+          "worst_false_alarm": {
+            "states": [
+              "S4_late_adverse"
+            ],
+            "count": 9,
+            "rate": 0.03,
+            "simultaneous95": [
+              0.009782573516836309,
+              0.06796468388317636
+            ]
+          },
+          "worst_power": {
+            "states": [
+              "R2_adverse_opposite"
+            ],
+            "count": 222,
+            "rate": 0.74,
+            "simultaneous95": [
+              0.6651743058183899,
+              0.8061141602181575
+            ]
+          }
+        }
+      }
+    }
+  },
+  "csv_rows": 48000,
+  "csv_sha256": "f6db8b0ced94c8959f2a01b88a8eefacf4e5c00e50d62d90b9f7ebd9a99a3ade"
+}

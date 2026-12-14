@@ -1,0 +1,122 @@
+{
+  "profile": "A",
+  "noise": "ar",
+  "design": "design_I",
+  "gates": [
+    1,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    20
+  ],
+  "radii": [
+    0.000249053612,
+    0.000248644887
+  ],
+  "linear": {
+    "cover": [
+      {
+        "cells": 1,
+        "depth": 0,
+        "upper_numerator": 260561785488,
+        "denominator": 274877906944
+      },
+      {
+        "cells": 42,
+        "depth": 21,
+        "upper_numerator": -640719769585,
+        "denominator": 274877906944
+      }
+    ],
+    "polynomial": {
+      "threshold": 2.5927718804949,
+      "power_lower": 0.396719725145
+    },
+    "finite": {
+      "threshold": 2.5930209341069,
+      "power_lower": 0.396527876103
+    }
+  },
+  "quadratic": {
+    "frobenius_upper": 0.00130308966775,
+    "rank": 3,
+    "sides": [
+      {
+        "cells": 10,
+        "depth": 8,
+        "upper_numerator": 218,
+        "denominator": 134217728,
+        "epsilon": 1.6242265701293945e-06,
+        "a2": 0.012618697308,
+        "remainder": 6.98824397e-06
+      },
+      {
+        "cells": 22,
+        "depth": 13,
+        "upper_numerator": 243,
+        "denominator": 134217728,
+        "epsilon": 1.8104910850524902e-06,
+        "a2": 0.012089528145,
+        "remainder": 6.71242202e-06
+      }
+    ],
+    "polynomial": {
+      "threshold": 1.6449230127556,
+      "threshold_decimal": "1.6449230127556",
+      "power_lower": 0.636147569231,
+      "size_upper": 0.05
+    },
+    "finite": {
+      "threshold": 1.6450254744106,
+      "threshold_decimal": "1.6450254744106",
+      "power_lower": 0.636070688019,
+      "size_upper": 0.05
+    },
+    "radii": [
+      0.000102450234,
+      0.000102286816
+    ]
+  },
+  "polynomial": {
+    "all_test": {
+      "distance": [
+        1.993122893811,
+        1.993122893816
+      ],
+      "power_upper": 0.636181013857
+    },
+    "linear": {
+      "distance": [
+        1.383006831626,
+        1.38300683163
+      ],
+      "power_upper": 0.396719779941
+    }
+  },
+  "finite": {
+    "all_test": {
+      "distance": [
+        1.993123611392,
+        1.993123913901
+      ],
+      "power_upper": 0.636181396865
+    },
+    "linear": {
+      "distance": [
+        1.383008236423,
+        1.383008553927
+      ],
+      "power_upper": 0.396720443882
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "model_sha256": "e767e126f1d933938010677d848b4f4f854e0eac908db92d5bb73157e4decc0c",
+  "alpha": "0.05",
+  "sd_multiplier_range": [
+    "1",
+    "1.005"
+  ],
+  "radius_range": [
+    "0",
+    "0.006"
+  ],
+  "noise": "known isotropic Gaussian in original whitened coordinates",
+  "means": "full Euclidean balls about each frozen polynomial mean",
+  "uniform_power_gap_upper": "0.00000576",
+  "critical_multiplier_at_zero_radius": [
+    "1.004204804014",
+    "1.004212974216"
+  ],
+  "critical_radius_at_unit_multiplier": [
+    "0.005227569737",
+    "0.005237727238"
+  ],
+  "cases": [
+    {
+      "sd_multiplier": "1.00420",
+      "radius": "0",
+      "lower": "0.800003330158",
+      "upper": "0.800008993694"
+    },
+    {
+      "sd_multiplier": "1.00422",
+      "radius": "0",
+      "lower": "0.799989466082",
+      "upper": "0.799995129740"
+    },
+    {
+      "sd_multiplier": "1.005",
+      "radius": "0",
+      "lower": "0.799448747621",
+      "upper": "0.799454416072"
+    },
+    {
+      "sd_multiplier": "1",
+      "radius": ".00522",
+      "lower": "0.800004238449",
+      "upper": "0.800009925755"
+    },
+    {
+      "sd_multiplier": "1",
+      "radius": ".00524",
+      "lower": "0.799993039927",
+      "upper": "0.799998727424"
+    }
+  ]
+}

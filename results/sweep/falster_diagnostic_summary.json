@@ -1,0 +1,949 @@
+{
+  "columns": 775,
+  "nonempty_labels": 762,
+  "unique_pairs": 2974,
+  "csv_rows": 3361,
+  "csv_sha256": "dc019e4b043d8e565aa4a10104e077b7265c9f22d20aade6f6c6ab4609db8251",
+  "input_sha256": {
+    "data/output_data.csv": "a14995ef035ac1927445bc502375ff0651289d2f21544a1eba43c09ee8c7c58f",
+    "data/output_uncertainty.csv": "2a04964d3392daa8c6eedc8a73666f16fa3fca36eec82a5b9bccda90911fc375",
+    "results/sweep/repeat_pairs.csv": "062e1000a710d345f257fbea655aaafe8b3df0b920992b2f24cd8dd67f4cb335",
+    "sweep/inputs/correlation.json": "12b0a31a7f465efee943a6f783eae651314f8a1be1b379265a5b9ba3b7221568",
+    "quadratic/model.npz": "3743dcff4801b3035e8575142f3296a3d3042b064863f57dcbf2c17ed56a1b14",
+    "quadratic/witness.json": "a558c5c03bd78256b4fbc99ff8176b68c4b0e509c7f3a756fdd51bfa5db1e5a0",
+    "results/implications.json": "d1f21980ce8d58365c78bb647510211f6cf5daa1fa37730e132bd007e4b1d100",
+    "sweep/inputs/A-emp-full.json": "c3a58a3922d1c0172f51d8d838853c1c5e21d29fe070672fb291ebee1efbadfe",
+    "results/sweep/A-emp-full.json": "3c8bcf847b57138a4de1d0530dfd42228c48dfab7618c45c1191f974d692d3d1"
+  },
+  "pairing": "One-based numerical columns only. log(D[column_2])-log(D[column_1]); lag counts columns, not time. Disjoint (1,2),...,(773,774) omits 775. Each lag uses all possible starts. Do not pool overlapping cohorts.",
+  "marginal_scale_sqrt2_times_median": [
+    0.007071067811865476,
+    0.007071067811865476,
+    0.007071067811865476,
+    0.007071067811865476,
+    0.007071067811865476,
+    0.007071067811865476,
+    0.007071067811865476,
+    0.007071067811865476,
+    0.007071067811865476,
+    0.007071067811865476,
+    0.007071067811865476,
+    0.007085209947489206,
+    0.007113494218736668,
+    0.007226631303726516,
+    0.007481189744953674,
+    0.008273149339882607,
+    0.010436896090313442,
+    0.016263455967290594,
+    0.029981327522309618,
+    0.05473006486383878
+  ],
+  "proxy": {
+    "retained": 290,
+    "cutoff": 1.5952378171908013,
+    "shrinkage": 0.1,
+    "note": "proxy_retained is blank outside the 387 disjoint pairs; all pairs are scored, including the 97 not used to estimate R."
+  },
+  "norms": "First 20 gates only: delta = dlog / marginal_scale, early 1:6, late 7:20. Suffix emp uses the inverse Cholesky of each principal R block separately; its squared block norms need not sum to the full squared norm.",
+  "model_A": {
+    "rise_m": [
+      0,
+      2
+    ],
+    "max_abs_fractional_conductivity": 0.1,
+    "max_abs_timing_us": 0.1,
+    "max_abs_gain": 0.005,
+    "rules": {
+      "ind": {
+        "threshold_finite": 1.64511362695148,
+        "threshold_polynomial": 1.64486362695148,
+        "uniform_radii_h0_h2": [
+          0.00025,
+          0.00025
+        ],
+        "refinement_h0_h2": [
+          {
+            "refined_pairs": 10,
+            "max_boxes": 15
+          },
+          {
+            "refined_pairs": 225,
+            "max_boxes": 59
+          }
+        ]
+      },
+      "emp": {
+        "threshold_finite": 1.6455320366477,
+        "threshold_polynomial": 1.6448900075887,
+        "uniform_radii_h0_h2": [
+          0.000641991747,
+          0.000641624982
+        ],
+        "refinement_h0_h2": [
+          {
+            "refined_pairs": 87,
+            "max_boxes": 199
+          },
+          {
+            "refined_pairs": 745,
+            "max_boxes": 71
+          }
+        ]
+      }
+    }
+  },
+  "score": "S denotes T of the paper: axial minus transverse quadratic plus trace. over = strict exceedance of each full rule's own finite threshold. ind uses independent errors; emp uses the frozen Falster correlation.",
+  "residual": {
+    "cutoff": 4.47213595499958,
+    "numerical_guard": 1e-08,
+    "definition": "resid0 and resid2 bracket the minimum 20-gate distance to each polynomial mean family over its own bounded nuisance box. hi is a feasible least-squares residual; lo uses supporting planes of Bernstein controls, subdividing if needed. Binary64 diagnostic, not an interval proof. above: lo > sqrt(20); within: hi <= sqrt(20), with a guard; otherwise unresolved. both means above for BOTH families (distance to their union). finite widens each bracket by the stored uniform mean radius, separately from score exceedance. If unresolved is nonzero the above fraction is a lower bound; add unresolved/n for the corresponding upper bound."
+  },
+  "interpretation": "Fractions use the entire indicated cohort as denominator. sqrt(k) is a noise-length scale, not a fitted chi-square cutoff. Pairs share columns; the proxy reuses this archive. These are not calibrated false alarms, independent repeats or evidence of groundwater interface motion.",
+  "groups": {
+    "disjoint_adjacent": {
+      "n": 387,
+      "norms": {
+        "norm_early": {
+          "p05": 0.06124107116488435,
+          "median": 0.22444495144812035,
+          "p95": 0.8628984179457818,
+          "max": 19.718825777507224
+        },
+        "norm_late": {
+          "p05": 0.5565561235853127,
+          "median": 1.1302993215670427,
+          "p95": 2.423882273117065,
+          "max": 13.202693966267049
+        },
+        "norm_full": {
+          "p05": 0.5994157250384737,
+          "median": 1.1797501252366884,
+          "p95": 2.576746082267594,
+          "max": 23.730638803255754
+        },
+        "norm_early_emp": {
+          "p05": 0.11117201569991476,
+          "median": 0.21104349652708126,
+          "p95": 0.5093107447578026,
+          "max": 9.173463147414807
+        },
+        "norm_late_emp": {
+          "p05": 0.5632745950954363,
+          "median": 1.0520126444372948,
+          "p95": 2.016145661689819,
+          "max": 8.310509607147745
+        },
+        "norm_full_emp": {
+          "p05": 0.5988851828425851,
+          "median": 1.079890412151032,
+          "p95": 2.0366671693067286,
+          "max": 10.155589731433007
+        }
+      },
+      "early_gt_late": {
+        "count": 2,
+        "fraction": 0.00516795865633075
+      },
+      "early_gt_sqrt6": {
+        "count": 3,
+        "fraction": 0.007751937984496124
+      },
+      "late_gt_sqrt14": {
+        "count": 5,
+        "fraction": 0.012919896640826873
+      },
+      "early_rms_gt_late_rms": {
+        "count": 27,
+        "fraction": 0.06976744186046512
+      },
+      "score_decisions_differ": {
+        "count": 0,
+        "fraction": 0.0
+      },
+      "ind": {
+        "score": {
+          "p05": -1.4502556643208155,
+          "median": -0.8593276532103239,
+          "p95": -0.24949949389532283,
+          "max": 1.3533734570618758
+        },
+        "score_over": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "over_polynomial_threshold": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "resid0_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "resid0_unresolved": 0,
+        "finite0_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "finite0_unresolved": 0,
+        "resid2_above": {
+          "count": 11,
+          "fraction": 0.028423772609819122
+        },
+        "resid2_unresolved": 0,
+        "finite2_above": {
+          "count": 11,
+          "fraction": 0.028423772609819122
+        },
+        "finite2_unresolved": 0,
+        "resid_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "resid_both_unresolved": 0,
+        "finite_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "finite_both_unresolved": 0,
+        "score_over_and_resid0_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "score_over_and_resid_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        }
+      },
+      "emp": {
+        "score": {
+          "p05": -1.266299525383726,
+          "median": -0.7026122054290158,
+          "p95": -0.1449635401544002,
+          "max": 1.1684297938673698
+        },
+        "score_over": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "over_polynomial_threshold": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "resid0_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "resid0_unresolved": 0,
+        "finite0_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "finite0_unresolved": 0,
+        "resid2_above": {
+          "count": 96,
+          "fraction": 0.24806201550387597
+        },
+        "resid2_unresolved": 0,
+        "finite2_above": {
+          "count": 96,
+          "fraction": 0.24806201550387597
+        },
+        "finite2_unresolved": 0,
+        "resid_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "resid_both_unresolved": 0,
+        "finite_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "finite_both_unresolved": 0,
+        "score_over_and_resid0_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "score_over_and_resid_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        }
+      }
+    },
+    "lag_1": {
+      "n": 774,
+      "norms": {
+        "norm_early": {
+          "p05": 0.05967639697353088,
+          "median": 0.23900105030937147,
+          "p95": 0.8524302508362652,
+          "max": 19.718825777507224
+        },
+        "norm_late": {
+          "p05": 0.5767946220223584,
+          "median": 1.1156361291255616,
+          "p95": 2.4066892954726526,
+          "max": 13.202693966267049
+        },
+        "norm_full": {
+          "p05": 0.6138307546716998,
+          "median": 1.1788256633463194,
+          "p95": 2.54815597658654,
+          "max": 23.730638803255754
+        },
+        "norm_early_emp": {
+          "p05": 0.10909122696593382,
+          "median": 0.21754109954816248,
+          "p95": 0.5370849707258429,
+          "max": 9.173463147414807
+        },
+        "norm_late_emp": {
+          "p05": 0.5899638459537833,
+          "median": 1.066412092348576,
+          "p95": 1.9596120492719395,
+          "max": 8.310509607147745
+        },
+        "norm_full_emp": {
+          "p05": 0.6186596858302101,
+          "median": 1.0922268435732128,
+          "p95": 1.9979574930724462,
+          "max": 10.155589731433007
+        }
+      },
+      "early_gt_late": {
+        "count": 8,
+        "fraction": 0.0103359173126615
+      },
+      "early_gt_sqrt6": {
+        "count": 5,
+        "fraction": 0.006459948320413436
+      },
+      "late_gt_sqrt14": {
+        "count": 6,
+        "fraction": 0.007751937984496124
+      },
+      "early_rms_gt_late_rms": {
+        "count": 66,
+        "fraction": 0.08527131782945736
+      },
+      "score_decisions_differ": {
+        "count": 0,
+        "fraction": 0.0
+      },
+      "ind": {
+        "score": {
+          "p05": -1.4585529186648885,
+          "median": -0.8575760023030834,
+          "p95": -0.2487604860748623,
+          "max": 1.3533734570618758
+        },
+        "score_over": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "over_polynomial_threshold": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "resid0_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "resid0_unresolved": 0,
+        "finite0_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "finite0_unresolved": 0,
+        "resid2_above": {
+          "count": 24,
+          "fraction": 0.031007751937984496
+        },
+        "resid2_unresolved": 0,
+        "finite2_above": {
+          "count": 24,
+          "fraction": 0.031007751937984496
+        },
+        "finite2_unresolved": 0,
+        "resid_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "resid_both_unresolved": 0,
+        "finite_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "finite_both_unresolved": 0,
+        "score_over_and_resid0_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "score_over_and_resid_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        }
+      },
+      "emp": {
+        "score": {
+          "p05": -1.29066901659632,
+          "median": -0.6960541706482,
+          "p95": -0.12298769194693505,
+          "max": 1.1684297938673698
+        },
+        "score_over": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "over_polynomial_threshold": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "resid0_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "resid0_unresolved": 0,
+        "finite0_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "finite0_unresolved": 0,
+        "resid2_above": {
+          "count": 193,
+          "fraction": 0.24935400516795866
+        },
+        "resid2_unresolved": 0,
+        "finite2_above": {
+          "count": 193,
+          "fraction": 0.24935400516795866
+        },
+        "finite2_unresolved": 0,
+        "resid_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "resid_both_unresolved": 0,
+        "finite_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "finite_both_unresolved": 0,
+        "score_over_and_resid0_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "score_over_and_resid_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        }
+      }
+    },
+    "lag_5": {
+      "n": 770,
+      "norms": {
+        "norm_early": {
+          "p05": 0.16845590070829633,
+          "median": 0.9460677266237654,
+          "p95": 2.2957352113401237,
+          "max": 21.07940368412017
+        },
+        "norm_late": {
+          "p05": 0.7536786326764735,
+          "median": 1.4165807347318613,
+          "p95": 3.393886079264839,
+          "max": 14.643063264977673
+        },
+        "norm_full": {
+          "p05": 0.9098271121670433,
+          "median": 1.825488744100487,
+          "p95": 4.176720777389057,
+          "max": 25.44610737760434
+        },
+        "norm_early_emp": {
+          "p05": 0.19579570313165504,
+          "median": 0.5035280339012921,
+          "p95": 1.2125506774820523,
+          "max": 9.776344346180748
+        },
+        "norm_late_emp": {
+          "p05": 0.7150171522480607,
+          "median": 1.203166306351622,
+          "p95": 2.5141696245460636,
+          "max": 9.481829455950813
+        },
+        "norm_full_emp": {
+          "p05": 0.796042232640039,
+          "median": 1.3056464906655125,
+          "p95": 2.653239729834405,
+          "max": 11.0478539097165
+        }
+      },
+      "early_gt_late": {
+        "count": 171,
+        "fraction": 0.22207792207792207
+      },
+      "early_gt_sqrt6": {
+        "count": 33,
+        "fraction": 0.04285714285714286
+      },
+      "late_gt_sqrt14": {
+        "count": 33,
+        "fraction": 0.04285714285714286
+      },
+      "early_rms_gt_late_rms": {
+        "count": 406,
+        "fraction": 0.5272727272727272
+      },
+      "score_decisions_differ": {
+        "count": 1,
+        "fraction": 0.0012987012987012987
+      },
+      "ind": {
+        "score": {
+          "p05": -1.6137161264543987,
+          "median": -0.8720383357291182,
+          "p95": -0.15614215219221786,
+          "max": 2.599670339707192
+        },
+        "score_over": {
+          "count": 4,
+          "fraction": 0.005194805194805195
+        },
+        "over_polynomial_threshold": {
+          "count": 4,
+          "fraction": 0.005194805194805195
+        },
+        "resid0_above": {
+          "count": 1,
+          "fraction": 0.0012987012987012987
+        },
+        "resid0_unresolved": 0,
+        "finite0_above": {
+          "count": 1,
+          "fraction": 0.0012987012987012987
+        },
+        "finite0_unresolved": 0,
+        "resid2_above": {
+          "count": 43,
+          "fraction": 0.05584415584415584
+        },
+        "resid2_unresolved": 0,
+        "finite2_above": {
+          "count": 43,
+          "fraction": 0.05584415584415584
+        },
+        "finite2_unresolved": 0,
+        "resid_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "resid_both_unresolved": 0,
+        "finite_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "finite_both_unresolved": 0,
+        "score_over_and_resid0_above": {
+          "count": 1,
+          "fraction": 0.0012987012987012987
+        },
+        "score_over_and_resid_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        }
+      },
+      "emp": {
+        "score": {
+          "p05": -1.4232173214906259,
+          "median": -0.6991277250250995,
+          "p95": -0.0346209647733277,
+          "max": 2.150326348721433
+        },
+        "score_over": {
+          "count": 3,
+          "fraction": 0.003896103896103896
+        },
+        "over_polynomial_threshold": {
+          "count": 3,
+          "fraction": 0.003896103896103896
+        },
+        "resid0_above": {
+          "count": 1,
+          "fraction": 0.0012987012987012987
+        },
+        "resid0_unresolved": 0,
+        "finite0_above": {
+          "count": 1,
+          "fraction": 0.0012987012987012987
+        },
+        "finite0_unresolved": 0,
+        "resid2_above": {
+          "count": 219,
+          "fraction": 0.2844155844155844
+        },
+        "resid2_unresolved": 0,
+        "finite2_above": {
+          "count": 219,
+          "fraction": 0.2844155844155844
+        },
+        "finite2_unresolved": 0,
+        "resid_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "resid_both_unresolved": 0,
+        "finite_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "finite_both_unresolved": 0,
+        "score_over_and_resid0_above": {
+          "count": 1,
+          "fraction": 0.0012987012987012987
+        },
+        "score_over_and_resid_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        }
+      }
+    },
+    "lag_20": {
+      "n": 755,
+      "norms": {
+        "norm_early": {
+          "p05": 0.7845429244518335,
+          "median": 3.6954538583606658,
+          "p95": 14.946151183235886,
+          "max": 24.719023713204272
+        },
+        "norm_late": {
+          "p05": 1.293602834753228,
+          "median": 3.1608772817936956,
+          "p95": 9.81294133521093,
+          "max": 16.791455098013312
+        },
+        "norm_full": {
+          "p05": 1.6185545599817444,
+          "median": 4.900458263096565,
+          "p95": 18.033985583886203,
+          "max": 29.70039497515382
+        },
+        "norm_early_emp": {
+          "p05": 0.5505620443046607,
+          "median": 1.819143814674763,
+          "p95": 7.078177983381504,
+          "max": 11.51972708492145
+        },
+        "norm_late_emp": {
+          "p05": 1.0233587794232368,
+          "median": 2.0604348208719943,
+          "p95": 6.118170300011173,
+          "max": 10.766702247663718
+        },
+        "norm_full_emp": {
+          "p05": 1.1664635068138047,
+          "median": 2.422802290016397,
+          "p95": 7.611873707074765,
+          "max": 12.728489987546364
+        }
+      },
+      "early_gt_late": {
+        "count": 553,
+        "fraction": 0.7324503311258278
+      },
+      "early_gt_sqrt6": {
+        "count": 566,
+        "fraction": 0.7496688741721854
+      },
+      "late_gt_sqrt14": {
+        "count": 264,
+        "fraction": 0.34966887417218545
+      },
+      "early_rms_gt_late_rms": {
+        "count": 688,
+        "fraction": 0.9112582781456954
+      },
+      "score_decisions_differ": {
+        "count": 5,
+        "fraction": 0.006622516556291391
+      },
+      "ind": {
+        "score": {
+          "p05": -1.8810112807905919,
+          "median": -0.9361920588045763,
+          "p95": 0.6192032579957261,
+          "max": 2.9275830853956704
+        },
+        "score_over": {
+          "count": 18,
+          "fraction": 0.02384105960264901
+        },
+        "over_polynomial_threshold": {
+          "count": 18,
+          "fraction": 0.02384105960264901
+        },
+        "resid0_above": {
+          "count": 9,
+          "fraction": 0.011920529801324504
+        },
+        "resid0_unresolved": 0,
+        "finite0_above": {
+          "count": 9,
+          "fraction": 0.011920529801324504
+        },
+        "finite0_unresolved": 0,
+        "resid2_above": {
+          "count": 87,
+          "fraction": 0.1152317880794702
+        },
+        "resid2_unresolved": 0,
+        "finite2_above": {
+          "count": 86,
+          "fraction": 0.11390728476821192
+        },
+        "finite2_unresolved": 1,
+        "resid_both_above": {
+          "count": 1,
+          "fraction": 0.0013245033112582781
+        },
+        "resid_both_unresolved": 0,
+        "finite_both_above": {
+          "count": 1,
+          "fraction": 0.0013245033112582781
+        },
+        "finite_both_unresolved": 0,
+        "score_over_and_resid0_above": {
+          "count": 7,
+          "fraction": 0.009271523178807948
+        },
+        "score_over_and_resid_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        }
+      },
+      "emp": {
+        "score": {
+          "p05": -1.6397555837690592,
+          "median": -0.7479505442025377,
+          "p95": 0.7034332484180952,
+          "max": 2.4679848332401657
+        },
+        "score_over": {
+          "count": 13,
+          "fraction": 0.017218543046357615
+        },
+        "over_polynomial_threshold": {
+          "count": 13,
+          "fraction": 0.017218543046357615
+        },
+        "resid0_above": {
+          "count": 6,
+          "fraction": 0.007947019867549669
+        },
+        "resid0_unresolved": 0,
+        "finite0_above": {
+          "count": 6,
+          "fraction": 0.007947019867549669
+        },
+        "finite0_unresolved": 0,
+        "resid2_above": {
+          "count": 307,
+          "fraction": 0.4066225165562914
+        },
+        "resid2_unresolved": 0,
+        "finite2_above": {
+          "count": 307,
+          "fraction": 0.4066225165562914
+        },
+        "finite2_unresolved": 0,
+        "resid_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "resid_both_unresolved": 0,
+        "finite_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "finite_both_unresolved": 0,
+        "score_over_and_resid0_above": {
+          "count": 5,
+          "fraction": 0.006622516556291391
+        },
+        "score_over_and_resid_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        }
+      }
+    },
+    "lag_100": {
+      "n": 675,
+      "norms": {
+        "norm_early": {
+          "p05": 3.0217647841965873,
+          "median": 21.584406887204565,
+          "p95": 31.629478111228412,
+          "max": 35.5485909124286
+        },
+        "norm_late": {
+          "p05": 3.209506260091947,
+          "median": 15.228896645694315,
+          "p95": 20.855854839833928,
+          "max": 23.75758800790422
+        },
+        "norm_full": {
+          "p05": 4.554110230947408,
+          "median": 26.51820563212851,
+          "p95": 37.47513385302787,
+          "max": 42.756581994033574
+        },
+        "norm_early_emp": {
+          "p05": 1.9962397817639361,
+          "median": 10.080060998375098,
+          "p95": 15.229284046337542,
+          "max": 16.659487467522315
+        },
+        "norm_late_emp": {
+          "p05": 2.284228327964425,
+          "median": 8.717006986920989,
+          "p95": 12.144634325211022,
+          "max": 14.120716705145604
+        },
+        "norm_full_emp": {
+          "p05": 2.945658178722381,
+          "median": 10.97761405081104,
+          "p95": 16.196686559908862,
+          "max": 17.856891291689454
+        }
+      },
+      "early_gt_late": {
+        "count": 617,
+        "fraction": 0.914074074074074
+      },
+      "early_gt_sqrt6": {
+        "count": 648,
+        "fraction": 0.96
+      },
+      "late_gt_sqrt14": {
+        "count": 623,
+        "fraction": 0.922962962962963
+      },
+      "early_rms_gt_late_rms": {
+        "count": 656,
+        "fraction": 0.9718518518518519
+      },
+      "score_decisions_differ": {
+        "count": 20,
+        "fraction": 0.02962962962962963
+      },
+      "ind": {
+        "score": {
+          "p05": -2.217579367967479,
+          "median": -0.9131176706757475,
+          "p95": 1.4452429564545974,
+          "max": 2.4304886330540034
+        },
+        "score_over": {
+          "count": 24,
+          "fraction": 0.035555555555555556
+        },
+        "over_polynomial_threshold": {
+          "count": 24,
+          "fraction": 0.035555555555555556
+        },
+        "resid0_above": {
+          "count": 2,
+          "fraction": 0.002962962962962963
+        },
+        "resid0_unresolved": 0,
+        "finite0_above": {
+          "count": 2,
+          "fraction": 0.002962962962962963
+        },
+        "finite0_unresolved": 0,
+        "resid2_above": {
+          "count": 256,
+          "fraction": 0.37925925925925924
+        },
+        "resid2_unresolved": 0,
+        "finite2_above": {
+          "count": 255,
+          "fraction": 0.37777777777777777
+        },
+        "finite2_unresolved": 1,
+        "resid_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "resid_both_unresolved": 0,
+        "finite_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        },
+        "finite_both_unresolved": 0,
+        "score_over_and_resid0_above": {
+          "count": 1,
+          "fraction": 0.0014814814814814814
+        },
+        "score_over_and_resid_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        }
+      },
+      "emp": {
+        "score": {
+          "p05": -1.9874684066086163,
+          "median": -0.5245850809329031,
+          "p95": 1.0333192361850518,
+          "max": 1.8470308970309641
+        },
+        "score_over": {
+          "count": 4,
+          "fraction": 0.005925925925925926
+        },
+        "over_polynomial_threshold": {
+          "count": 4,
+          "fraction": 0.005925925925925926
+        },
+        "resid0_above": {
+          "count": 81,
+          "fraction": 0.12
+        },
+        "resid0_unresolved": 0,
+        "finite0_above": {
+          "count": 81,
+          "fraction": 0.12
+        },
+        "finite0_unresolved": 0,
+        "resid2_above": {
+          "count": 464,
+          "fraction": 0.6874074074074074
+        },
+        "resid2_unresolved": 0,
+        "finite2_above": {
+          "count": 464,
+          "fraction": 0.6874074074074074
+        },
+        "finite2_unresolved": 0,
+        "resid_both_above": {
+          "count": 52,
+          "fraction": 0.07703703703703704
+        },
+        "resid_both_unresolved": 0,
+        "finite_both_above": {
+          "count": 52,
+          "fraction": 0.07703703703703704
+        },
+        "finite_both_unresolved": 0,
+        "score_over_and_resid0_above": {
+          "count": 3,
+          "fraction": 0.0044444444444444444
+        },
+        "score_over_and_resid_both_above": {
+          "count": 0,
+          "fraction": 0.0
+        }
+      }
+    }
+  }
+}

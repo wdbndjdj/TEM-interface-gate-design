@@ -1,0 +1,95 @@
+{
+  "model_sha256": "e767e126f1d933938010677d848b4f4f854e0eac908db92d5bb73157e4decc0c",
+  "quadrature_sha256": "f6b50f647f5162efb86c373e1ba31018521c52478914c07407cd3d34a2554bf7",
+  "transfer_requires": "Uniform error no larger than 0.00025 per side (finite_check.py)",
+  "gain_attainable": "0.005242",
+  "threshold": "1.64511362695148",
+  "power_lower": "0.800002838654",
+  "coverage": [
+    {
+      "side": 0,
+      "variance_upper": 0.011526851783789918,
+      "root_upper": 0.009246431291103363,
+      "leaf_upper": 8.285045623779297e-06,
+      "leaf_upper_numerator": 1112,
+      "leaf_upper_denominator": 134217728,
+      "leaves": 8,
+      "deepest_leaf": 7,
+      "split_axes_by_path": {
+        "": 3,
+        "0": 3,
+        "01": 3,
+        "011": 3,
+        "0110": 3,
+        "01101": 3,
+        "011011": 4
+      },
+      "leaf_numerators_by_path": {
+        "00": -1060869,
+        "010": -61776,
+        "01100": -2806,
+        "011010": 1112,
+        "0110110": 773,
+        "0110111": 270,
+        "0111": -278,
+        "1": 355
+      }
+    },
+    {
+      "side": 1,
+      "variance_upper": 0.011644595579615025,
+      "root_upper": 0.0006538033485412598,
+      "leaf_upper": 9.648501873016357e-06,
+      "leaf_upper_numerator": 1295,
+      "leaf_upper_denominator": 134217728,
+      "leaves": 9,
+      "deepest_leaf": 7,
+      "split_axes_by_path": {
+        "": 0,
+        "1": 2,
+        "11": 0,
+        "111": 2,
+        "1111": 0,
+        "11110": 2,
+        "11111": 2,
+        "111111": 0
+      },
+      "leaf_numerators_by_path": {
+        "0": -169,
+        "10": -213896,
+        "110": -1561,
+        "1110": -16075,
+        "111100": -16962,
+        "111101": 409,
+        "111110": 1295,
+        "1111110": 1243,
+        "1111111": 424
+      }
+    }
+  ],
+  "gain_excluded": "0.005256",
+  "pair_normalized": [
+    [
+      "1",
+      "-1",
+      "1",
+      "-.15611",
+      "-.49697"
+    ],
+    [
+      ".85902",
+      "1",
+      ".78978",
+      "-1",
+      "-1"
+    ]
+  ],
+  "upper_case": {
+    "omitted": [],
+    "distance": [
+      "2.486437565925",
+      "2.486437764471"
+    ],
+    "power_upper": "0.799989614356"
+  }
+}

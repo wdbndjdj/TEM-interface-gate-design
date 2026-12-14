@@ -1,0 +1,360 @@
+{
+  "tensors": [
+    {
+      "profile": "A",
+      "exact_match": true,
+      "max_abs_control_difference": 0.0,
+      "frozen_sha256": "e767e126f1d933938010677d848b4f4f854e0eac908db92d5bb73157e4decc0c",
+      "rebuilt_sha256": "e767e126f1d933938010677d848b4f4f854e0eac908db92d5bb73157e4decc0c"
+    },
+    {
+      "profile": "B",
+      "exact_match": true,
+      "max_abs_control_difference": 0.0,
+      "frozen_sha256": "a6963232b35535dd422e323d9f6bf53d802c2f11e205838444dd32199a5c0379",
+      "rebuilt_sha256": "a6963232b35535dd422e323d9f6bf53d802c2f11e205838444dd32199a5c0379"
+    },
+    {
+      "profile": "C",
+      "exact_match": true,
+      "max_abs_control_difference": 0.0,
+      "frozen_sha256": "6099bf22b7d294a31c58f03bec4e04607c6a698140d8f0dc7fc36054585bd37b",
+      "rebuilt_sha256": "6099bf22b7d294a31c58f03bec4e04607c6a698140d8f0dc7fc36054585bd37b"
+    },
+    {
+      "profile": "D",
+      "exact_match": true,
+      "max_abs_control_difference": 0.0,
+      "frozen_sha256": "9e4c4f754ce8d1532b4521019dfae8edb362cbabf06923fcb0525bbb5582c528",
+      "rebuilt_sha256": "9e4c4f754ce8d1532b4521019dfae8edb362cbabf06923fcb0525bbb5582c528"
+    }
+  ],
+  "screening": {
+    "ar": {
+      "matches_frozen": true,
+      "leading_gates": [
+        2,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20
+      ],
+      "searches": 10
+    },
+    "emp": {
+      "matches_frozen": true,
+      "leading_gates": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20
+      ],
+      "searches": 1
+    },
+    "four": {
+      "matches_frozen": true,
+      "leading_gates": [
+        8,
+        11,
+        15,
+        16
+      ],
+      "searches": 9
+    }
+  },
+  "proposals": [
+    {
+      "name": "A-ind-late",
+      "matches_frozen": true,
+      "training": {
+        "distance": 2.1431383839288687,
+        "rank": 3,
+        "weight": 65.0,
+        "rotate": 0.0,
+        "best_round": 6,
+        "estimated_loss": [
+          2.329471194533827e-06,
+          2.5826250191312084e-07
+        ]
+      },
+      "linear_margin": 1.4974324899783245
+    },
+    {
+      "name": "B-ind-full",
+      "matches_frozen": true,
+      "training": {
+        "distance": 3.4854181720053097,
+        "rank": 3,
+        "weight": 65.0,
+        "rotate": 0.0,
+        "best_round": 7,
+        "estimated_loss": [
+          3.884173987818197e-06,
+          8.533505109072356e-07
+        ]
+      },
+      "linear_margin": 2.9548663306610896
+    },
+    {
+      "name": "B-ind-late",
+      "matches_frozen": true,
+      "training": {
+        "distance": 2.297679547177624,
+        "rank": 3,
+        "weight": 65.0,
+        "rotate": 0.0,
+        "best_round": 3,
+        "estimated_loss": [
+          2.615039454494363e-06,
+          1.3154250762192156e-06
+        ]
+      },
+      "linear_margin": 2.0297042031322214
+    },
+    {
+      "name": "C-ind-full",
+      "matches_frozen": true,
+      "training": {
+        "distance": 2.9505141572471034,
+        "rank": 3,
+        "weight": 65.0,
+        "cap": 0.005,
+        "tilt": [
+          -0.00046427201183113866,
+          0.000324793585978898,
+          -0.008540237217421956,
+          0.060125639189538276,
+          -0.1279586155090652,
+          0.00542877249677281
+        ],
+        "best_round": 11,
+        "estimated_loss": [
+          0.020293389297809494,
+          0.01897740376768726
+        ]
+      },
+      "linear_margin": 2.6218938173574586
+    },
+    {
+      "name": "C-ind-late",
+      "matches_frozen": true,
+      "training": {
+        "distance": 2.8566733832463878,
+        "rank": 3,
+        "weight": 65.0,
+        "cap": 0.005,
+        "tilt": [
+          -0.0075314710039412515,
+          0.01391243485289186,
+          -0.02479371106658655,
+          0.009704495426318889,
+          -0.0014791716446990613,
+          0.0004317851779725995
+        ],
+        "best_round": 10,
+        "estimated_loss": [
+          0.0010274268376957328,
+          0.008909554338963427
+        ]
+      },
+      "linear_margin": 2.6033618277468875
+    },
+    {
+      "name": "D-ind-full",
+      "matches_frozen": true,
+      "training": {
+        "distance": 5.139904979492192,
+        "rank": 3,
+        "weight": 65.0,
+        "rotate": 0.0,
+        "best_round": 6,
+        "estimated_loss": [
+          2.5545370731662615e-06,
+          8.546602722721165e-06
+        ]
+      },
+      "linear_margin": 3.9941436571439244
+    },
+    {
+      "name": "D-ind-late",
+      "matches_frozen": true,
+      "training": {
+        "distance": 4.146423588910458,
+        "rank": 3,
+        "weight": 65.0,
+        "rotate": 0.0,
+        "best_round": 5,
+        "estimated_loss": [
+          4.1347363181842655e-06,
+          3.0544974095010335e-06
+        ]
+      },
+      "linear_margin": 3.4129329166357354
+    },
+    {
+      "name": "A-ar-full",
+      "matches_frozen": true,
+      "training": {
+        "distance": 2.0028102239092,
+        "rank": 3,
+        "weight": 65.0,
+        "rotate": 0.0,
+        "best_round": 5,
+        "estimated_loss": [
+          4.014824761035223e-06,
+          2.963940093417703e-06
+        ]
+      },
+      "linear_margin": 1.4509025285348096
+    },
+    {
+      "name": "A-ar-late",
+      "matches_frozen": true,
+      "training": {
+        "distance": 1.8564359928370724,
+        "rank": 3,
+        "weight": 65.0,
+        "rotate": 0.0,
+        "best_round": 7,
+        "estimated_loss": [
+          3.7476489634840444e-06,
+          1.6304358827058055e-06
+        ]
+      },
+      "linear_margin": 1.36242165840415
+    },
+    {
+      "name": "A-ar-best",
+      "matches_frozen": true,
+      "training": {
+        "distance": 2.000465707498232,
+        "rank": 3,
+        "weight": 65.0,
+        "rotate": 0.0,
+        "best_round": 2,
+        "estimated_loss": [
+          8.856316729548421e-06,
+          5.063655584634061e-06
+        ]
+      },
+      "linear_margin": 1.3928038474162907
+    },
+    {
+      "name": "A-ar-design_I",
+      "matches_frozen": true,
+      "training": {
+        "distance": 1.9931228938139327,
+        "rank": 3,
+        "weight": 65.0,
+        "rotate": 0.0,
+        "best_round": 5,
+        "estimated_loss": [
+          3.7428936046238375e-06,
+          3.488037474812948e-06
+        ]
+      },
+      "linear_margin": 1.3830066895099449
+    },
+    {
+      "name": "A-emp-full",
+      "matches_frozen": true,
+      "training": {
+        "distance": 2.971712776648871,
+        "rank": 3,
+        "weight": 65.0,
+        "rotate": 0.0,
+        "best_round": 6,
+        "estimated_loss": [
+          2.3210258412109293e-06,
+          0.0001416541956834451
+        ]
+      },
+      "linear_margin": 2.2318765705691117
+    },
+    {
+      "name": "A-emp-late",
+      "matches_frozen": true,
+      "training": {
+        "distance": 2.6930525597532946,
+        "rank": 3,
+        "weight": 65.0,
+        "rotate": 0.0,
+        "best_round": 8,
+        "estimated_loss": [
+          1.988760710818535e-06,
+          1.0104778531895394e-06
+        ]
+      },
+      "linear_margin": 1.9390129981665956
+    },
+    {
+      "name": "A-emp-best",
+      "matches_frozen": true,
+      "training": {
+        "distance": 2.9634891664117164,
+        "rank": 3,
+        "weight": 65.0,
+        "rotate": 0.0,
+        "best_round": 8,
+        "estimated_loss": [
+          2.087381849851039e-06,
+          3.1808772014347906e-06
+        ]
+      },
+      "linear_margin": 2.218353568388369
+    },
+    {
+      "name": "A-emp-design_I",
+      "matches_frozen": true,
+      "training": {
+        "distance": 2.9286308923053004,
+        "rank": 3,
+        "weight": 65.0,
+        "rotate": 0.0,
+        "best_round": 6,
+        "estimated_loss": [
+          2.537456557543973e-06,
+          2.3755483563291185e-06
+        ]
+      },
+      "linear_margin": 2.1530081909431624
+    },
+    {
+      "name": "A-emp-n5",
+      "matches_frozen": true,
+      "training": {
+        "distance": 2.5265290793992436,
+        "rank": 3,
+        "weight": 65.0,
+        "rotate": 0.0,
+        "best_round": 5,
+        "estimated_loss": [
+          2.1177801281800725e-05,
+          1.0046774586311177e-05
+        ]
+      },
+      "linear_margin": 1.7721174676782778
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "precision": 192,
+  "n_entries": 14560,
+  "max_ratio": 0.010428105085085187,
+  "jump_coefficients": 2800,
+  "jump_ratio": 0.04836649073394242,
+  "actual_crossings": 140,
+  "bound_candidates": 140,
+  "max_weight_ratio": 0.9432003577913198
+}

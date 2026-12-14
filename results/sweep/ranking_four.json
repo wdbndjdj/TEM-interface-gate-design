@@ -1,0 +1,60 @@
+{
+  "noise": "emp",
+  "count": 4845,
+  "selected": [
+    5,
+    8,
+    11,
+    15,
+    16
+  ],
+  "pairs": 10,
+  "polynomial": {
+    "winner_lower": 0.810898909176,
+    "rival_distance_upper": 2.142291889548,
+    "rival_power_upper": 0.690559985492,
+    "limiting_rival": [
+      8,
+      11,
+      15,
+      16
+    ],
+    "assignments": [
+      1969,
+      153,
+      69,
+      479,
+      233,
+      308,
+      606,
+      703,
+      36,
+      289
+    ],
+    "minimum_count": 5
+  },
+  "finite": {
+    "winner_lower": 0.810739514012,
+    "rival_distance_upper": 2.142292338429,
+    "rival_power_upper": 0.69056014373,
+    "limiting_rival": [
+      8,
+      11,
+      15,
+      16
+    ],
+    "assignments": [
+      1969,
+      153,
+      69,
+      479,
+      233,
+      308,
+      606,
+      703,
+      36,
+      289
+    ],
+    "minimum_count": 5
+  }
+}

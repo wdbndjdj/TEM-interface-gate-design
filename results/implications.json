@@ -1,0 +1,86 @@
+{
+  "model_sha256": "e767e126f1d933938010677d848b4f4f854e0eac908db92d5bb73157e4decc0c",
+  "quadrature_sha256": "f6b50f647f5162efb86c373e1ba31018521c52478914c07407cd3d34a2554bf7",
+  "read_finite_proof": true,
+  "assumed_radius_per_side": "0.00025",
+  "size_upper": "0.05",
+  "quadratic_threshold": "1.64511362695148",
+  "full_power_interval": [
+    "0.802775371128",
+    "0.803058500068"
+  ],
+  "linear_threshold": "2.803819146955",
+  "linear_power_interval": [
+    "0.519930619024",
+    "0.520329267100"
+  ],
+  "quadratic_advantage_lower": "0.282446104028",
+  "excluded_power_upper": "0.799839022014",
+  "minimal_power_intervals": {
+    "keep_1_5": [
+      "0.800463053223",
+      "0.800748185559"
+    ],
+    "keep_1_2": [
+      "0.800071421668",
+      "0.800357568890"
+    ],
+    "keep_2_3_5": [
+      "0.800172171046",
+      "0.800459228803"
+    ]
+  },
+  "subset_classification": {
+    "total_subsets": 1048576,
+    "feasible_subsets": 56,
+    "feasible_count_by_number_kept": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      10,
+      19,
+      17,
+      7,
+      1
+    ],
+    "minimum_number": 15,
+    "unique_best_15": [
+      1,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20
+    ]
+  },
+  "omit_first_six_power_upper": "0.691035278510",
+  "early_gain_lower": "0.111740092618",
+  "early_nominal_share_percent_upper": "0.001165665025",
+  "fixed_conductivities": {
+    "threshold": "5.71",
+    "size_upper": "0.049959133137",
+    "power_lower": "0.954174283308"
+  }
+}

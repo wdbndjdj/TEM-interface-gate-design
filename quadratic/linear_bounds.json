@@ -1,0 +1,13 @@
+{
+  "model_sha256": "e767e126f1d933938010677d848b4f4f854e0eac908db92d5bb73157e4decc0c",
+  "linear_margin_lower": "1.695333079998",
+  "linear_margin_upper": "1.6953336165464",
+  "linear_power_lower": "0.520129838689",
+  "linear_power_upper": "0.520130052470",
+  "threshold_unscaled": "2.803569146954",
+  "leaf_counts": [
+    7,
+    43
+  ],
+  "mixture_count": 5
+}

@@ -1,0 +1,104 @@
+{
+  "model_sha256": "e767e126f1d933938010677d848b4f4f854e0eac908db92d5bb73157e4decc0c",
+  "matches_frozen_model": true,
+  "model_source": "regenerated",
+  "probabilities": {
+    "z_bracket": [
+      "1.64485362695147",
+      "1.64485362695148"
+    ],
+    "cdf_remainder_upper": "0.121",
+    "derivative_lower": [
+      "0.148",
+      "0.164"
+    ],
+    "false_alarm_upper": "0.05",
+    "polynomial": {
+      "radius": "0.0",
+      "power_lower": "0.8029141477",
+      "threshold_with_upper_quantile": "1.64486362695148"
+    },
+    "conditional_transfer": {
+      "radius": "0.005",
+      "power_lower": "0.8001273973",
+      "threshold_with_upper_quantile": "1.64986362695148"
+    }
+  },
+  "pair": {
+    "distance_lower": 2.496950314128726,
+    "distance_upper": 2.496950314131799,
+    "power_upper": "0.802919785"
+  },
+  "hypotheses": [
+    {
+      "root_upper": 0.009154655039310455,
+      "leaf_upper": 9.506940841674805e-06,
+      "leaf_upper_numerator": 1276,
+      "leaf_upper_denominator": 134217728,
+      "leaves": 10,
+      "deepest_leaf": 7,
+      "split_axes_by_path": {
+        "": 3,
+        "0": 3,
+        "01": 3,
+        "011": 3,
+        "0110": 3,
+        "01101": 3,
+        "011011": 4,
+        "0111": 3,
+        "01110": 4
+      },
+      "leaf_numerators_by_path": {
+        "00": -1111018,
+        "010": -74043,
+        "01100": -5596,
+        "011010": 1140,
+        "0110110": 940,
+        "0110111": 998,
+        "011100": -228,
+        "011101": 1276,
+        "01111": -19982,
+        "1": 350
+      },
+      "hypothesis": 0,
+      "variance_upper": 0.011286368489592611
+    },
+    {
+      "root_upper": 0.0007443651556968689,
+      "leaf_upper": 9.447336196899414e-06,
+      "leaf_upper_numerator": 1268,
+      "leaf_upper_denominator": 134217728,
+      "leaves": 12,
+      "deepest_leaf": 8,
+      "split_axes_by_path": {
+        "": 2,
+        "1": 0,
+        "11": 2,
+        "111": 0,
+        "1110": 0,
+        "1111": 2,
+        "11110": 0,
+        "111101": 2,
+        "11111": 0,
+        "111111": 2,
+        "1111110": 0
+      },
+      "leaf_numerators_by_path": {
+        "0": -363208,
+        "10": 98,
+        "110": -28935,
+        "11100": -5616,
+        "11101": 1234,
+        "111100": -14076,
+        "1111010": -3611,
+        "1111011": 1268,
+        "111110": -30,
+        "11111100": 836,
+        "11111101": 307,
+        "1111111": -2432
+      },
+      "hypothesis": 1,
+      "variance_upper": 0.011402987227822823
+    }
+  ]
+}

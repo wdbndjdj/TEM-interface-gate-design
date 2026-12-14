@@ -1,0 +1,112 @@
+{
+  "model_sha256": "e767e126f1d933938010677d848b4f4f854e0eac908db92d5bb73157e4decc0c",
+  "source": "archived summaries",
+  "conditional_on": "Two-sided whitened mean distance, unchanged identity covariance",
+  "size_limit": "0.05",
+  "target": "0.8",
+  "minimal_design_names": {
+    "keep_1_5": "I",
+    "keep_1_2": "II",
+    "keep_2_3_5": "III"
+  },
+  "polynomial_ban_distance_upper": "2.485387054533",
+  "sufficient_radii": {
+    "three_minimal_designs_delta_at_most": "0.00037756973780",
+    "all_17_exclusions_delta_below": "0.00054390299569",
+    "full_classification_delta_at_most": "0.00037756973780",
+    "unique_15_exact_z_delta_below": "0.00034431168500",
+    "unique_15_rounded_z_delta_below": "0.00034431168499"
+  },
+  "cases": [
+    {
+      "delta_per_side": "0.00025000000000",
+      "quadratic_threshold": "1.64511362695148",
+      "linear_threshold_unscaled": "2.80381914695400025000000000",
+      "optimal_power_intervals": {
+        "all_20": [
+          "0.802775371128",
+          "0.803058500068"
+        ],
+        "I": [
+          "0.800463053223",
+          "0.800748185559"
+        ],
+        "II": [
+          "0.800071421668",
+          "0.800357568890"
+        ],
+        "III": [
+          "0.800172171046",
+          "0.800459228803"
+        ]
+      },
+      "all_20_linear_interval": [
+        "0.519930619025",
+        "0.520329267100"
+      ],
+      "upper_power_every_excluded_subset": "0.799835396004",
+      "full_classification_certified": true,
+      "unique_best_15_certified": true
+    },
+    {
+      "delta_per_side": "0.00030000000000",
+      "quadratic_threshold": "1.64516362695148",
+      "linear_threshold_unscaled": "2.80386914695400030000000000",
+      "optimal_power_intervals": {
+        "all_20": [
+          "0.802747608714",
+          "0.803086235992"
+        ],
+        "I": [
+          "0.800435094862",
+          "0.800776117503"
+        ],
+        "II": [
+          "0.800043430309",
+          "0.800385533787"
+        ],
+        "III": [
+          "0.800144188171",
+          "0.800487185129"
+        ]
+      },
+      "all_20_linear_interval": [
+        "0.519890774493",
+        "0.520369109418"
+      ],
+      "upper_power_every_excluded_subset": "0.799863404866",
+      "full_classification_certified": true,
+      "unique_best_15_certified": true
+    },
+    {
+      "delta_per_side": "0.00034000000000",
+      "quadratic_threshold": "1.64520362695148",
+      "linear_threshold_unscaled": "2.80390914695400034000000000",
+      "optimal_power_intervals": {
+        "all_20": [
+          "0.802725397082",
+          "0.803108423028"
+        ],
+        "I": [
+          "0.800412726475",
+          "0.800798461360"
+        ],
+        "II": [
+          "0.800021035526",
+          "0.800407904007"
+        ],
+        "III": [
+          "0.800121800175",
+          "0.800509548492"
+        ]
+      },
+      "all_20_linear_interval": [
+        "0.519858898724",
+        "0.520400983127"
+      ],
+      "upper_power_every_excluded_subset": "0.799885810260",
+      "full_classification_certified": true,
+      "unique_best_15_certified": true
+    }
+  ]
+}
